@@ -370,60 +370,63 @@ local OutlastHubNormalPremium_2 = {
 	UIStroke_123 = Instance.new("UIStroke"),
 	TextBox_3 = Instance.new("TextBox"),
 	Delay = Instance.new("TextBox"),
-	MouseClickTouchPlayertoKill = Instance.new("TextLabel"),
+	Ignore = Instance.new("TextButton"),
 	UIStroke_124 = Instance.new("UIStroke"),
-	WipButton_49 = Instance.new("TextButton"),
-	UIStroke_125 = Instance.new("UIStroke"),
-	UICorner_27 = Instance.new("UICorner"),
 	TextLabel_41 = Instance.new("TextLabel"),
-	TextLabel_42 = Instance.new("TextLabel"),
-	WipButton_50 = Instance.new("TextButton"),
+	MouseClickTouchPlayertoKill = Instance.new("TextLabel"),
+	UIStroke_125 = Instance.new("UIStroke"),
+	WipButton_49 = Instance.new("TextButton"),
 	UIStroke_126 = Instance.new("UIStroke"),
+	UICorner_27 = Instance.new("UICorner"),
+	TextLabel_42 = Instance.new("TextLabel"),
+	TextLabel_43 = Instance.new("TextLabel"),
+	WipButton_50 = Instance.new("TextButton"),
+	UIStroke_127 = Instance.new("UIStroke"),
 	mainFrame_11 = Instance.new("Frame"),
 	bSliderFrame_11 = Instance.new("Frame"),
 	slideFrame_11 = Instance.new("Frame"),
 	amountValue_11 = Instance.new("TextLabel"),
-	UIStroke_127 = Instance.new("UIStroke"),
+	UIStroke_128 = Instance.new("UIStroke"),
 	UICorner_28 = Instance.new("UICorner"),
 	UIAspectRatioConstraint_11 = Instance.new("UIAspectRatioConstraint"),
-	UIStroke_128 = Instance.new("UIStroke"),
-	Tab4Button = Instance.new("TextButton"),
 	UIStroke_129 = Instance.new("UIStroke"),
+	Tab4Button = Instance.new("TextButton"),
+	UIStroke_130 = Instance.new("UIStroke"),
 	ImageLabel_7 = Instance.new("ImageLabel"),
 	TabFrame5 = Instance.new("ScrollingFrame"),
-	TextLabel_43 = Instance.new("TextLabel"),
+	TextLabel_44 = Instance.new("TextLabel"),
 	WipButton_51 = Instance.new("TextButton"),
 	UICorner_29 = Instance.new("UICorner"),
-	UIStroke_130 = Instance.new("UIStroke"),
 	UIStroke_131 = Instance.new("UIStroke"),
-	TextLabel_44 = Instance.new("TextLabel"),
+	UIStroke_132 = Instance.new("UIStroke"),
+	TextLabel_45 = Instance.new("TextLabel"),
 	WipButton_52 = Instance.new("TextButton"),
 	UICorner_30 = Instance.new("UICorner"),
-	UIStroke_132 = Instance.new("UIStroke"),
 	UIStroke_133 = Instance.new("UIStroke"),
-	Rejoin = Instance.new("TextButton"),
 	UIStroke_134 = Instance.new("UIStroke"),
-	TextLabel_45 = Instance.new("TextLabel"),
+	Rejoin = Instance.new("TextButton"),
+	UIStroke_135 = Instance.new("UIStroke"),
+	TextLabel_46 = Instance.new("TextLabel"),
 	WipButton_53 = Instance.new("TextButton"),
 	UICorner_31 = Instance.new("UICorner"),
-	UIStroke_135 = Instance.new("UIStroke"),
 	UIStroke_136 = Instance.new("UIStroke"),
-	TextLabel_46 = Instance.new("TextLabel"),
+	UIStroke_137 = Instance.new("UIStroke"),
+	TextLabel_47 = Instance.new("TextLabel"),
 	WipButton_54 = Instance.new("TextButton"),
 	UICorner_32 = Instance.new("UICorner"),
-	UIStroke_137 = Instance.new("UIStroke"),
 	UIStroke_138 = Instance.new("UIStroke"),
-	TeleportToAll = Instance.new("TextButton"),
 	UIStroke_139 = Instance.new("UIStroke"),
+	TeleportToAll = Instance.new("TextButton"),
+	UIStroke_140 = Instance.new("UIStroke"),
 	UIGradient = Instance.new("UIGradient"),
 	UICorner_33 = Instance.new("UICorner"),
-	TextLabel_47 = Instance.new("TextLabel"),
-	TextBox_4 = Instance.new("TextBox"),
 	TextLabel_48 = Instance.new("TextLabel"),
+	TextBox_4 = Instance.new("TextBox"),
+	TextLabel_49 = Instance.new("TextLabel"),
 	WipButton_55 = Instance.new("TextButton"),
 	UICorner_34 = Instance.new("UICorner"),
-	UIStroke_140 = Instance.new("UIStroke"),
 	UIStroke_141 = Instance.new("UIStroke"),
+	UIStroke_142 = Instance.new("UIStroke"),
 	TabFrame6 = Instance.new("ScrollingFrame"),
 	LunchRoom = Instance.new("TextButton"),
 	BasketBallCourt = Instance.new("TextButton"),
@@ -431,11 +434,11 @@ local OutlastHubNormalPremium_2 = {
 	LeaderboardArea = Instance.new("TextButton"),
 	BathroomArea = Instance.new("TextButton"),
 	Tab6Button = Instance.new("TextButton"),
-	UIStroke_142 = Instance.new("UIStroke"),
+	UIStroke_143 = Instance.new("UIStroke"),
 	ImageLabel_8 = Instance.new("ImageLabel"),
 	Tab5Button = Instance.new("TextButton"),
 	ImageLabel_9 = Instance.new("ImageLabel"),
-	UIStroke_143 = Instance.new("UIStroke"),
+	UIStroke_144 = Instance.new("UIStroke"),
 	TabFrame7 = Instance.new("ScrollingFrame"),
 	idk = Instance.new("TextButton"),
 	idk_2 = Instance.new("TextButton"),
@@ -3516,7 +3519,7 @@ OutlastHubNormalPremium_2.TextBox_3.Parent = OutlastHubNormalPremium_2.AutoHit
 OutlastHubNormalPremium_2.TextBox_3.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
 OutlastHubNormalPremium_2.TextBox_3.BorderColor3 = Color3.fromRGB(0, 0, 0)
 OutlastHubNormalPremium_2.TextBox_3.BorderSizePixel = 0
-OutlastHubNormalPremium_2.TextBox_3.Position = UDim2.new(0.0529547073, 0, 1.18518519, 0)
+OutlastHubNormalPremium_2.TextBox_3.Position = UDim2.new(0.0033093174, 0, 1.18518519, 0)
 OutlastHubNormalPremium_2.TextBox_3.Size = UDim2.new(0, 113, 0, 13)
 OutlastHubNormalPremium_2.TextBox_3.Font = Enum.Font.SourceSans
 OutlastHubNormalPremium_2.TextBox_3.PlaceholderText = "RangeForHit"
@@ -3529,7 +3532,7 @@ OutlastHubNormalPremium_2.Delay.Parent = OutlastHubNormalPremium_2.AutoHit
 OutlastHubNormalPremium_2.Delay.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
 OutlastHubNormalPremium_2.Delay.BorderColor3 = Color3.fromRGB(0, 0, 0)
 OutlastHubNormalPremium_2.Delay.BorderSizePixel = 0
-OutlastHubNormalPremium_2.Delay.Position = UDim2.new(0.560046911, 0, 1.18518519, 0)
+OutlastHubNormalPremium_2.Delay.Position = UDim2.new(0.450117826, 0, 1.18518519, 0)
 OutlastHubNormalPremium_2.Delay.Size = UDim2.new(0, 113, 0, 13)
 OutlastHubNormalPremium_2.Delay.Font = Enum.Font.SourceSans
 OutlastHubNormalPremium_2.Delay.PlaceholderColor3 = Color3.fromRGB(127, 127, 127)
@@ -3537,6 +3540,34 @@ OutlastHubNormalPremium_2.Delay.PlaceholderText = "Delay- Max : 0.5 - Min: 0.14"
 OutlastHubNormalPremium_2.Delay.Text = ""
 OutlastHubNormalPremium_2.Delay.TextColor3 = Color3.fromRGB(255, 255, 255)
 OutlastHubNormalPremium_2.Delay.TextSize = 12.000
+
+OutlastHubNormalPremium_2.Ignore.Name = "Ignore"
+OutlastHubNormalPremium_2.Ignore.Parent = OutlastHubNormalPremium_2.AutoHit
+OutlastHubNormalPremium_2.Ignore.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
+OutlastHubNormalPremium_2.Ignore.BorderColor3 = Color3.fromRGB(27, 42, 53)
+OutlastHubNormalPremium_2.Ignore.Position = UDim2.new(0.432624102, 0, 0.259259254, 0)
+OutlastHubNormalPremium_2.Ignore.Size = UDim2.new(0, 15, 0, 15)
+OutlastHubNormalPremium_2.Ignore.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.Ignore.Text = ""
+OutlastHubNormalPremium_2.Ignore.TextColor3 = Color3.fromRGB(0, 0, 0)
+OutlastHubNormalPremium_2.Ignore.TextSize = 14.000
+
+OutlastHubNormalPremium_2.UIStroke_124.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_124.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_124.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_124.Parent = OutlastHubNormalPremium_2.Ignore
+
+OutlastHubNormalPremium_2.TextLabel_41.Parent = OutlastHubNormalPremium_2.AutoHit
+OutlastHubNormalPremium_2.TextLabel_41.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_41.BackgroundTransparency = 1.000
+OutlastHubNormalPremium_2.TextLabel_41.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OutlastHubNormalPremium_2.TextLabel_41.BorderSizePixel = 0
+OutlastHubNormalPremium_2.TextLabel_41.Position = UDim2.new(0.528368771, 0, 0.259259254, 0)
+OutlastHubNormalPremium_2.TextLabel_41.Size = UDim2.new(0, 68, 0, 12)
+OutlastHubNormalPremium_2.TextLabel_41.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.TextLabel_41.Text = "IgnoreKnock"
+OutlastHubNormalPremium_2.TextLabel_41.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_41.TextSize = 14.000
 
 OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.Name = "MouseClick / Touch Player to Kill"
 OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.Parent = OutlastHubNormalPremium_2.TabFrame2
@@ -3550,10 +3581,10 @@ OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.TextSize = 14.000
 OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.TextStrokeTransparency = 0.000
 OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.TextXAlignment = Enum.TextXAlignment.Left
 
-OutlastHubNormalPremium_2.UIStroke_124.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_124.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_124.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_124.Parent = OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill
+OutlastHubNormalPremium_2.UIStroke_125.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_125.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_125.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_125.Parent = OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill
 
 OutlastHubNormalPremium_2.WipButton_49.Name = "WipButton"
 OutlastHubNormalPremium_2.WipButton_49.Parent = OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill
@@ -3566,41 +3597,41 @@ OutlastHubNormalPremium_2.WipButton_49.Text = ""
 OutlastHubNormalPremium_2.WipButton_49.TextColor3 = Color3.fromRGB(0, 0, 0)
 OutlastHubNormalPremium_2.WipButton_49.TextSize = 14.000
 
-OutlastHubNormalPremium_2.UIStroke_125.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_125.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_125.Thickness = 1.399999976158142
-OutlastHubNormalPremium_2.UIStroke_125.Parent = OutlastHubNormalPremium_2.WipButton_49
+OutlastHubNormalPremium_2.UIStroke_126.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_126.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_126.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_126.Parent = OutlastHubNormalPremium_2.WipButton_49
 
 OutlastHubNormalPremium_2.UICorner_27.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_27.Parent = OutlastHubNormalPremium_2.WipButton_49
 
-OutlastHubNormalPremium_2.TextLabel_41.Parent = OutlastHubNormalPremium_2.TabFrame2
-OutlastHubNormalPremium_2.TextLabel_41.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
-OutlastHubNormalPremium_2.TextLabel_41.BorderColor3 = Color3.fromRGB(27, 42, 53)
-OutlastHubNormalPremium_2.TextLabel_41.Position = UDim2.new(0.0126965456, 0, 0.487445444, 0)
-OutlastHubNormalPremium_2.TextLabel_41.Size = UDim2.new(0, 282, 0, 48)
-OutlastHubNormalPremium_2.TextLabel_41.Font = Enum.Font.SourceSans
-OutlastHubNormalPremium_2.TextLabel_41.Text = ""
-OutlastHubNormalPremium_2.TextLabel_41.TextColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_41.TextSize = 14.000
-OutlastHubNormalPremium_2.TextLabel_41.TextStrokeTransparency = 0.000
-OutlastHubNormalPremium_2.TextLabel_41.TextXAlignment = Enum.TextXAlignment.Left
-
-OutlastHubNormalPremium_2.TextLabel_42.Parent = OutlastHubNormalPremium_2.TextLabel_41
-OutlastHubNormalPremium_2.TextLabel_42.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_42.BackgroundTransparency = 1.000
+OutlastHubNormalPremium_2.TextLabel_42.Parent = OutlastHubNormalPremium_2.TabFrame2
+OutlastHubNormalPremium_2.TextLabel_42.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
 OutlastHubNormalPremium_2.TextLabel_42.BorderColor3 = Color3.fromRGB(27, 42, 53)
-OutlastHubNormalPremium_2.TextLabel_42.Position = UDim2.new(0.0248226952, 0, 0, 0)
-OutlastHubNormalPremium_2.TextLabel_42.Size = UDim2.new(0, 72, 0, 27)
+OutlastHubNormalPremium_2.TextLabel_42.Position = UDim2.new(0.0126965456, 0, 0.487445444, 0)
+OutlastHubNormalPremium_2.TextLabel_42.Size = UDim2.new(0, 282, 0, 48)
 OutlastHubNormalPremium_2.TextLabel_42.Font = Enum.Font.SourceSans
-OutlastHubNormalPremium_2.TextLabel_42.Text = "Sensitivity"
+OutlastHubNormalPremium_2.TextLabel_42.Text = ""
 OutlastHubNormalPremium_2.TextLabel_42.TextColor3 = Color3.fromRGB(255, 255, 255)
 OutlastHubNormalPremium_2.TextLabel_42.TextSize = 14.000
 OutlastHubNormalPremium_2.TextLabel_42.TextStrokeTransparency = 0.000
 OutlastHubNormalPremium_2.TextLabel_42.TextXAlignment = Enum.TextXAlignment.Left
 
+OutlastHubNormalPremium_2.TextLabel_43.Parent = OutlastHubNormalPremium_2.TextLabel_42
+OutlastHubNormalPremium_2.TextLabel_43.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_43.BackgroundTransparency = 1.000
+OutlastHubNormalPremium_2.TextLabel_43.BorderColor3 = Color3.fromRGB(27, 42, 53)
+OutlastHubNormalPremium_2.TextLabel_43.Position = UDim2.new(0.0248226952, 0, 0, 0)
+OutlastHubNormalPremium_2.TextLabel_43.Size = UDim2.new(0, 72, 0, 27)
+OutlastHubNormalPremium_2.TextLabel_43.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.TextLabel_43.Text = "Sensitivity"
+OutlastHubNormalPremium_2.TextLabel_43.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_43.TextSize = 14.000
+OutlastHubNormalPremium_2.TextLabel_43.TextStrokeTransparency = 0.000
+OutlastHubNormalPremium_2.TextLabel_43.TextXAlignment = Enum.TextXAlignment.Left
+
 OutlastHubNormalPremium_2.WipButton_50.Name = "WipButton"
-OutlastHubNormalPremium_2.WipButton_50.Parent = OutlastHubNormalPremium_2.TextLabel_41
+OutlastHubNormalPremium_2.WipButton_50.Parent = OutlastHubNormalPremium_2.TextLabel_42
 OutlastHubNormalPremium_2.WipButton_50.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
 OutlastHubNormalPremium_2.WipButton_50.BorderColor3 = Color3.fromRGB(27, 42, 53)
 OutlastHubNormalPremium_2.WipButton_50.Position = UDim2.new(0.904255271, 0, 0.493055552, 0)
@@ -3610,13 +3641,13 @@ OutlastHubNormalPremium_2.WipButton_50.Text = ""
 OutlastHubNormalPremium_2.WipButton_50.TextColor3 = Color3.fromRGB(0, 0, 0)
 OutlastHubNormalPremium_2.WipButton_50.TextSize = 14.000
 
-OutlastHubNormalPremium_2.UIStroke_126.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_126.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_126.Thickness = 1.399999976158142
-OutlastHubNormalPremium_2.UIStroke_126.Parent = OutlastHubNormalPremium_2.WipButton_50
+OutlastHubNormalPremium_2.UIStroke_127.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_127.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_127.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_127.Parent = OutlastHubNormalPremium_2.WipButton_50
 
 OutlastHubNormalPremium_2.mainFrame_11.Name = "mainFrame"
-OutlastHubNormalPremium_2.mainFrame_11.Parent = OutlastHubNormalPremium_2.TextLabel_41
+OutlastHubNormalPremium_2.mainFrame_11.Parent = OutlastHubNormalPremium_2.TextLabel_42
 OutlastHubNormalPremium_2.mainFrame_11.AnchorPoint = Vector2.new(0.5, 0.5)
 OutlastHubNormalPremium_2.mainFrame_11.BackgroundColor3 = Color3.fromRGB(35, 35, 35)
 OutlastHubNormalPremium_2.mainFrame_11.BackgroundTransparency = 1.000
@@ -3659,10 +3690,10 @@ OutlastHubNormalPremium_2.amountValue_11.TextSize = 15.000
 OutlastHubNormalPremium_2.amountValue_11.TextStrokeTransparency = 0.000
 OutlastHubNormalPremium_2.amountValue_11.TextWrapped = true
 
-OutlastHubNormalPremium_2.UIStroke_127.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_127.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_127.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_127.Parent = OutlastHubNormalPremium_2.bSliderFrame_11
+OutlastHubNormalPremium_2.UIStroke_128.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_128.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_128.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_128.Parent = OutlastHubNormalPremium_2.bSliderFrame_11
 
 OutlastHubNormalPremium_2.UICorner_28.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_28.Parent = OutlastHubNormalPremium_2.bSliderFrame_11
@@ -3670,10 +3701,10 @@ OutlastHubNormalPremium_2.UICorner_28.Parent = OutlastHubNormalPremium_2.bSlider
 OutlastHubNormalPremium_2.UIAspectRatioConstraint_11.Parent = OutlastHubNormalPremium_2.mainFrame_11
 OutlastHubNormalPremium_2.UIAspectRatioConstraint_11.AspectRatio = 2.010
 
-OutlastHubNormalPremium_2.UIStroke_128.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_128.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_128.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_128.Parent = OutlastHubNormalPremium_2.TextLabel_41
+OutlastHubNormalPremium_2.UIStroke_129.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_129.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_129.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_129.Parent = OutlastHubNormalPremium_2.TextLabel_42
 
 OutlastHubNormalPremium_2.Tab4Button.Name = "Tab4Button"
 OutlastHubNormalPremium_2.Tab4Button.Parent = OutlastHubNormalPremium_2.Container
@@ -3687,10 +3718,10 @@ OutlastHubNormalPremium_2.Tab4Button.TextColor3 = Color3.fromRGB(255, 255, 255)
 OutlastHubNormalPremium_2.Tab4Button.TextSize = 14.000
 OutlastHubNormalPremium_2.Tab4Button.TextStrokeTransparency = 0.000
 
-OutlastHubNormalPremium_2.UIStroke_129.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_129.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_129.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_129.Parent = OutlastHubNormalPremium_2.Tab4Button
+OutlastHubNormalPremium_2.UIStroke_130.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_130.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_130.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_130.Parent = OutlastHubNormalPremium_2.Tab4Button
 
 OutlastHubNormalPremium_2.ImageLabel_7.Parent = OutlastHubNormalPremium_2.Tab4Button
 OutlastHubNormalPremium_2.ImageLabel_7.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
@@ -3712,20 +3743,20 @@ OutlastHubNormalPremium_2.TabFrame5.Size = UDim2.new(0, 297, 0, 225)
 OutlastHubNormalPremium_2.TabFrame5.Visible = false
 OutlastHubNormalPremium_2.TabFrame5.ScrollBarThickness = 0
 
-OutlastHubNormalPremium_2.TextLabel_43.Parent = OutlastHubNormalPremium_2.TabFrame5
-OutlastHubNormalPremium_2.TextLabel_43.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
-OutlastHubNormalPremium_2.TextLabel_43.BorderColor3 = Color3.fromRGB(27, 42, 53)
-OutlastHubNormalPremium_2.TextLabel_43.Position = UDim2.new(0.0261645596, 0, 0.103197649, 0)
-OutlastHubNormalPremium_2.TextLabel_43.Size = UDim2.new(0, 282, 0, 27)
-OutlastHubNormalPremium_2.TextLabel_43.Font = Enum.Font.SourceSans
-OutlastHubNormalPremium_2.TextLabel_43.Text = "AntiDeathVoid"
-OutlastHubNormalPremium_2.TextLabel_43.TextColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_43.TextSize = 14.000
-OutlastHubNormalPremium_2.TextLabel_43.TextStrokeTransparency = 0.000
-OutlastHubNormalPremium_2.TextLabel_43.TextXAlignment = Enum.TextXAlignment.Left
+OutlastHubNormalPremium_2.TextLabel_44.Parent = OutlastHubNormalPremium_2.TabFrame5
+OutlastHubNormalPremium_2.TextLabel_44.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+OutlastHubNormalPremium_2.TextLabel_44.BorderColor3 = Color3.fromRGB(27, 42, 53)
+OutlastHubNormalPremium_2.TextLabel_44.Position = UDim2.new(0.0261645596, 0, 0.103197649, 0)
+OutlastHubNormalPremium_2.TextLabel_44.Size = UDim2.new(0, 282, 0, 27)
+OutlastHubNormalPremium_2.TextLabel_44.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.TextLabel_44.Text = "AntiDeathVoid"
+OutlastHubNormalPremium_2.TextLabel_44.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_44.TextSize = 14.000
+OutlastHubNormalPremium_2.TextLabel_44.TextStrokeTransparency = 0.000
+OutlastHubNormalPremium_2.TextLabel_44.TextXAlignment = Enum.TextXAlignment.Left
 
 OutlastHubNormalPremium_2.WipButton_51.Name = "WipButton"
-OutlastHubNormalPremium_2.WipButton_51.Parent = OutlastHubNormalPremium_2.TextLabel_43
+OutlastHubNormalPremium_2.WipButton_51.Parent = OutlastHubNormalPremium_2.TextLabel_44
 OutlastHubNormalPremium_2.WipButton_51.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
 OutlastHubNormalPremium_2.WipButton_51.BorderColor3 = Color3.fromRGB(27, 42, 53)
 OutlastHubNormalPremium_2.WipButton_51.Position = UDim2.new(0.90780139, 0, 0.222222224, 0)
@@ -3738,30 +3769,30 @@ OutlastHubNormalPremium_2.WipButton_51.TextSize = 14.000
 OutlastHubNormalPremium_2.UICorner_29.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_29.Parent = OutlastHubNormalPremium_2.WipButton_51
 
-OutlastHubNormalPremium_2.UIStroke_130.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_130.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_130.Thickness = 1.399999976158142
-OutlastHubNormalPremium_2.UIStroke_130.Parent = OutlastHubNormalPremium_2.WipButton_51
-
 OutlastHubNormalPremium_2.UIStroke_131.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 OutlastHubNormalPremium_2.UIStroke_131.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_131.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_131.Parent = OutlastHubNormalPremium_2.TextLabel_43
+OutlastHubNormalPremium_2.UIStroke_131.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_131.Parent = OutlastHubNormalPremium_2.WipButton_51
 
-OutlastHubNormalPremium_2.TextLabel_44.Parent = OutlastHubNormalPremium_2.TabFrame5
-OutlastHubNormalPremium_2.TextLabel_44.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
-OutlastHubNormalPremium_2.TextLabel_44.BorderColor3 = Color3.fromRGB(27, 42, 53)
-OutlastHubNormalPremium_2.TextLabel_44.Position = UDim2.new(0.0261645596, 0, 0.0217505954, 0)
-OutlastHubNormalPremium_2.TextLabel_44.Size = UDim2.new(0, 282, 0, 27)
-OutlastHubNormalPremium_2.TextLabel_44.Font = Enum.Font.SourceSans
-OutlastHubNormalPremium_2.TextLabel_44.Text = "AntiAFK"
-OutlastHubNormalPremium_2.TextLabel_44.TextColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_44.TextSize = 14.000
-OutlastHubNormalPremium_2.TextLabel_44.TextStrokeTransparency = 0.000
-OutlastHubNormalPremium_2.TextLabel_44.TextXAlignment = Enum.TextXAlignment.Left
+OutlastHubNormalPremium_2.UIStroke_132.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_132.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_132.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_132.Parent = OutlastHubNormalPremium_2.TextLabel_44
+
+OutlastHubNormalPremium_2.TextLabel_45.Parent = OutlastHubNormalPremium_2.TabFrame5
+OutlastHubNormalPremium_2.TextLabel_45.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+OutlastHubNormalPremium_2.TextLabel_45.BorderColor3 = Color3.fromRGB(27, 42, 53)
+OutlastHubNormalPremium_2.TextLabel_45.Position = UDim2.new(0.0261645596, 0, 0.0217505954, 0)
+OutlastHubNormalPremium_2.TextLabel_45.Size = UDim2.new(0, 282, 0, 27)
+OutlastHubNormalPremium_2.TextLabel_45.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.TextLabel_45.Text = "AntiAFK"
+OutlastHubNormalPremium_2.TextLabel_45.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_45.TextSize = 14.000
+OutlastHubNormalPremium_2.TextLabel_45.TextStrokeTransparency = 0.000
+OutlastHubNormalPremium_2.TextLabel_45.TextXAlignment = Enum.TextXAlignment.Left
 
 OutlastHubNormalPremium_2.WipButton_52.Name = "WipButton"
-OutlastHubNormalPremium_2.WipButton_52.Parent = OutlastHubNormalPremium_2.TextLabel_44
+OutlastHubNormalPremium_2.WipButton_52.Parent = OutlastHubNormalPremium_2.TextLabel_45
 OutlastHubNormalPremium_2.WipButton_52.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
 OutlastHubNormalPremium_2.WipButton_52.BorderColor3 = Color3.fromRGB(27, 42, 53)
 OutlastHubNormalPremium_2.WipButton_52.Position = UDim2.new(0.90780139, 0, 0.222222224, 0)
@@ -3774,15 +3805,15 @@ OutlastHubNormalPremium_2.WipButton_52.TextSize = 14.000
 OutlastHubNormalPremium_2.UICorner_30.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_30.Parent = OutlastHubNormalPremium_2.WipButton_52
 
-OutlastHubNormalPremium_2.UIStroke_132.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_132.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_132.Thickness = 1.399999976158142
-OutlastHubNormalPremium_2.UIStroke_132.Parent = OutlastHubNormalPremium_2.WipButton_52
-
 OutlastHubNormalPremium_2.UIStroke_133.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 OutlastHubNormalPremium_2.UIStroke_133.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_133.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_133.Parent = OutlastHubNormalPremium_2.TextLabel_44
+OutlastHubNormalPremium_2.UIStroke_133.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_133.Parent = OutlastHubNormalPremium_2.WipButton_52
+
+OutlastHubNormalPremium_2.UIStroke_134.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_134.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_134.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_134.Parent = OutlastHubNormalPremium_2.TextLabel_45
 
 OutlastHubNormalPremium_2.Rejoin.Name = "Rejoin"
 OutlastHubNormalPremium_2.Rejoin.Parent = OutlastHubNormalPremium_2.TabFrame5
@@ -3794,25 +3825,25 @@ OutlastHubNormalPremium_2.Rejoin.Text = "Rejoin"
 OutlastHubNormalPremium_2.Rejoin.TextColor3 = Color3.fromRGB(255, 255, 255)
 OutlastHubNormalPremium_2.Rejoin.TextSize = 14.000
 
-OutlastHubNormalPremium_2.UIStroke_134.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_134.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_134.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_134.Parent = OutlastHubNormalPremium_2.Rejoin
+OutlastHubNormalPremium_2.UIStroke_135.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_135.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_135.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_135.Parent = OutlastHubNormalPremium_2.Rejoin
 
-OutlastHubNormalPremium_2.TextLabel_45.Parent = OutlastHubNormalPremium_2.TabFrame5
-OutlastHubNormalPremium_2.TextLabel_45.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
-OutlastHubNormalPremium_2.TextLabel_45.BorderColor3 = Color3.fromRGB(27, 42, 53)
-OutlastHubNormalPremium_2.TextLabel_45.Position = UDim2.new(0.0261645559, 0, 0.172913879, 0)
-OutlastHubNormalPremium_2.TextLabel_45.Size = UDim2.new(0, 282, 0, 27)
-OutlastHubNormalPremium_2.TextLabel_45.Font = Enum.Font.SourceSans
-OutlastHubNormalPremium_2.TextLabel_45.Text = "AntiGamePlayPaused"
-OutlastHubNormalPremium_2.TextLabel_45.TextColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_45.TextSize = 14.000
-OutlastHubNormalPremium_2.TextLabel_45.TextStrokeTransparency = 0.000
-OutlastHubNormalPremium_2.TextLabel_45.TextXAlignment = Enum.TextXAlignment.Left
+OutlastHubNormalPremium_2.TextLabel_46.Parent = OutlastHubNormalPremium_2.TabFrame5
+OutlastHubNormalPremium_2.TextLabel_46.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+OutlastHubNormalPremium_2.TextLabel_46.BorderColor3 = Color3.fromRGB(27, 42, 53)
+OutlastHubNormalPremium_2.TextLabel_46.Position = UDim2.new(0.0261645559, 0, 0.172913879, 0)
+OutlastHubNormalPremium_2.TextLabel_46.Size = UDim2.new(0, 282, 0, 27)
+OutlastHubNormalPremium_2.TextLabel_46.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.TextLabel_46.Text = "AntiGamePlayPaused"
+OutlastHubNormalPremium_2.TextLabel_46.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_46.TextSize = 14.000
+OutlastHubNormalPremium_2.TextLabel_46.TextStrokeTransparency = 0.000
+OutlastHubNormalPremium_2.TextLabel_46.TextXAlignment = Enum.TextXAlignment.Left
 
 OutlastHubNormalPremium_2.WipButton_53.Name = "WipButton"
-OutlastHubNormalPremium_2.WipButton_53.Parent = OutlastHubNormalPremium_2.TextLabel_45
+OutlastHubNormalPremium_2.WipButton_53.Parent = OutlastHubNormalPremium_2.TextLabel_46
 OutlastHubNormalPremium_2.WipButton_53.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
 OutlastHubNormalPremium_2.WipButton_53.BorderColor3 = Color3.fromRGB(27, 42, 53)
 OutlastHubNormalPremium_2.WipButton_53.Position = UDim2.new(0.90780139, 0, 0.222222224, 0)
@@ -3825,30 +3856,30 @@ OutlastHubNormalPremium_2.WipButton_53.TextSize = 14.000
 OutlastHubNormalPremium_2.UICorner_31.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_31.Parent = OutlastHubNormalPremium_2.WipButton_53
 
-OutlastHubNormalPremium_2.UIStroke_135.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_135.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_135.Thickness = 1.399999976158142
-OutlastHubNormalPremium_2.UIStroke_135.Parent = OutlastHubNormalPremium_2.WipButton_53
-
 OutlastHubNormalPremium_2.UIStroke_136.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 OutlastHubNormalPremium_2.UIStroke_136.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_136.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_136.Parent = OutlastHubNormalPremium_2.TextLabel_45
+OutlastHubNormalPremium_2.UIStroke_136.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_136.Parent = OutlastHubNormalPremium_2.WipButton_53
 
-OutlastHubNormalPremium_2.TextLabel_46.Parent = OutlastHubNormalPremium_2.TabFrame5
-OutlastHubNormalPremium_2.TextLabel_46.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
-OutlastHubNormalPremium_2.TextLabel_46.BorderColor3 = Color3.fromRGB(27, 42, 53)
-OutlastHubNormalPremium_2.TextLabel_46.Position = UDim2.new(0.0261645596, 0, 0.240681782, 0)
-OutlastHubNormalPremium_2.TextLabel_46.Size = UDim2.new(0, 282, 0, 27)
-OutlastHubNormalPremium_2.TextLabel_46.Font = Enum.Font.SourceSans
-OutlastHubNormalPremium_2.TextLabel_46.Text = "DisableThrowables"
-OutlastHubNormalPremium_2.TextLabel_46.TextColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_46.TextSize = 14.000
-OutlastHubNormalPremium_2.TextLabel_46.TextStrokeTransparency = 0.000
-OutlastHubNormalPremium_2.TextLabel_46.TextXAlignment = Enum.TextXAlignment.Left
+OutlastHubNormalPremium_2.UIStroke_137.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_137.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_137.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_137.Parent = OutlastHubNormalPremium_2.TextLabel_46
+
+OutlastHubNormalPremium_2.TextLabel_47.Parent = OutlastHubNormalPremium_2.TabFrame5
+OutlastHubNormalPremium_2.TextLabel_47.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+OutlastHubNormalPremium_2.TextLabel_47.BorderColor3 = Color3.fromRGB(27, 42, 53)
+OutlastHubNormalPremium_2.TextLabel_47.Position = UDim2.new(0.0261645596, 0, 0.240681782, 0)
+OutlastHubNormalPremium_2.TextLabel_47.Size = UDim2.new(0, 282, 0, 27)
+OutlastHubNormalPremium_2.TextLabel_47.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.TextLabel_47.Text = "DisableThrowables"
+OutlastHubNormalPremium_2.TextLabel_47.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_47.TextSize = 14.000
+OutlastHubNormalPremium_2.TextLabel_47.TextStrokeTransparency = 0.000
+OutlastHubNormalPremium_2.TextLabel_47.TextXAlignment = Enum.TextXAlignment.Left
 
 OutlastHubNormalPremium_2.WipButton_54.Name = "WipButton"
-OutlastHubNormalPremium_2.WipButton_54.Parent = OutlastHubNormalPremium_2.TextLabel_46
+OutlastHubNormalPremium_2.WipButton_54.Parent = OutlastHubNormalPremium_2.TextLabel_47
 OutlastHubNormalPremium_2.WipButton_54.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
 OutlastHubNormalPremium_2.WipButton_54.BorderColor3 = Color3.fromRGB(27, 42, 53)
 OutlastHubNormalPremium_2.WipButton_54.Position = UDim2.new(0.90780139, 0, 0.222222224, 0)
@@ -3861,15 +3892,15 @@ OutlastHubNormalPremium_2.WipButton_54.TextSize = 14.000
 OutlastHubNormalPremium_2.UICorner_32.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_32.Parent = OutlastHubNormalPremium_2.WipButton_54
 
-OutlastHubNormalPremium_2.UIStroke_137.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_137.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_137.Thickness = 1.399999976158142
-OutlastHubNormalPremium_2.UIStroke_137.Parent = OutlastHubNormalPremium_2.WipButton_54
-
 OutlastHubNormalPremium_2.UIStroke_138.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 OutlastHubNormalPremium_2.UIStroke_138.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_138.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_138.Parent = OutlastHubNormalPremium_2.TextLabel_46
+OutlastHubNormalPremium_2.UIStroke_138.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_138.Parent = OutlastHubNormalPremium_2.WipButton_54
+
+OutlastHubNormalPremium_2.UIStroke_139.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_139.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_139.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_139.Parent = OutlastHubNormalPremium_2.TextLabel_47
 
 OutlastHubNormalPremium_2.TeleportToAll.Name = "TeleportToAll"
 OutlastHubNormalPremium_2.TeleportToAll.Parent = OutlastHubNormalPremium_2.TabFrame5
@@ -3884,10 +3915,10 @@ OutlastHubNormalPremium_2.TeleportToAll.TextColor3 = Color3.fromRGB(255, 255, 25
 OutlastHubNormalPremium_2.TeleportToAll.TextSize = 11.000
 OutlastHubNormalPremium_2.TeleportToAll.TextXAlignment = Enum.TextXAlignment.Left
 
-OutlastHubNormalPremium_2.UIStroke_139.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_139.Color = Color3.fromRGB(24, 24, 24)
-OutlastHubNormalPremium_2.UIStroke_139.Thickness = 2.299999952316284
-OutlastHubNormalPremium_2.UIStroke_139.Parent = OutlastHubNormalPremium_2.TeleportToAll
+OutlastHubNormalPremium_2.UIStroke_140.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_140.Color = Color3.fromRGB(24, 24, 24)
+OutlastHubNormalPremium_2.UIStroke_140.Thickness = 2.299999952316284
+OutlastHubNormalPremium_2.UIStroke_140.Parent = OutlastHubNormalPremium_2.TeleportToAll
 
 OutlastHubNormalPremium_2.UIGradient.Color = ColorSequence.new{ColorSequenceKeypoint.new(0.00, Color3.fromRGB(59, 59, 59)), ColorSequenceKeypoint.new(0.14, Color3.fromRGB(206, 206, 206)), ColorSequenceKeypoint.new(1.00, Color3.fromRGB(255, 255, 255))}
 OutlastHubNormalPremium_2.UIGradient.Rotation = -90
@@ -3896,18 +3927,18 @@ OutlastHubNormalPremium_2.UIGradient.Parent = OutlastHubNormalPremium_2.Teleport
 OutlastHubNormalPremium_2.UICorner_33.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_33.Parent = OutlastHubNormalPremium_2.TeleportToAll
 
-OutlastHubNormalPremium_2.TextLabel_47.Parent = OutlastHubNormalPremium_2.TeleportToAll
-OutlastHubNormalPremium_2.TextLabel_47.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_47.BackgroundTransparency = 1.000
-OutlastHubNormalPremium_2.TextLabel_47.BorderColor3 = Color3.fromRGB(0, 0, 0)
-OutlastHubNormalPremium_2.TextLabel_47.BorderSizePixel = 0
-OutlastHubNormalPremium_2.TextLabel_47.Position = UDim2.new(2.76922846, 0, -0.0909090936, 0)
-OutlastHubNormalPremium_2.TextLabel_47.Size = UDim2.new(0, 58, 0, 12)
-OutlastHubNormalPremium_2.TextLabel_47.Font = Enum.Font.Ubuntu
-OutlastHubNormalPremium_2.TextLabel_47.Text = "TeleportToAll"
-OutlastHubNormalPremium_2.TextLabel_47.TextColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_47.TextSize = 12.000
-OutlastHubNormalPremium_2.TextLabel_47.TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_48.Parent = OutlastHubNormalPremium_2.TeleportToAll
+OutlastHubNormalPremium_2.TextLabel_48.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_48.BackgroundTransparency = 1.000
+OutlastHubNormalPremium_2.TextLabel_48.BorderColor3 = Color3.fromRGB(0, 0, 0)
+OutlastHubNormalPremium_2.TextLabel_48.BorderSizePixel = 0
+OutlastHubNormalPremium_2.TextLabel_48.Position = UDim2.new(2.76922846, 0, -0.0909090936, 0)
+OutlastHubNormalPremium_2.TextLabel_48.Size = UDim2.new(0, 58, 0, 12)
+OutlastHubNormalPremium_2.TextLabel_48.Font = Enum.Font.Ubuntu
+OutlastHubNormalPremium_2.TextLabel_48.Text = "TeleportToAll"
+OutlastHubNormalPremium_2.TextLabel_48.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_48.TextSize = 12.000
+OutlastHubNormalPremium_2.TextLabel_48.TextStrokeColor3 = Color3.fromRGB(255, 255, 255)
 
 OutlastHubNormalPremium_2.TextBox_4.Parent = OutlastHubNormalPremium_2.TeleportToAll
 OutlastHubNormalPremium_2.TextBox_4.BackgroundColor3 = Color3.fromRGB(20, 20, 20)
@@ -3920,20 +3951,20 @@ OutlastHubNormalPremium_2.TextBox_4.Text = ""
 OutlastHubNormalPremium_2.TextBox_4.TextColor3 = Color3.fromRGB(255, 255, 255)
 OutlastHubNormalPremium_2.TextBox_4.TextSize = 14.000
 
-OutlastHubNormalPremium_2.TextLabel_48.Parent = OutlastHubNormalPremium_2.TabFrame5
-OutlastHubNormalPremium_2.TextLabel_48.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
-OutlastHubNormalPremium_2.TextLabel_48.BorderColor3 = Color3.fromRGB(27, 42, 53)
-OutlastHubNormalPremium_2.TextLabel_48.Position = UDim2.new(0.0261645596, 0, 0.316038549, 0)
-OutlastHubNormalPremium_2.TextLabel_48.Size = UDim2.new(0, 282, 0, 27)
-OutlastHubNormalPremium_2.TextLabel_48.Font = Enum.Font.SourceSans
-OutlastHubNormalPremium_2.TextLabel_48.Text = "HideAllUi's"
-OutlastHubNormalPremium_2.TextLabel_48.TextColor3 = Color3.fromRGB(255, 255, 255)
-OutlastHubNormalPremium_2.TextLabel_48.TextSize = 14.000
-OutlastHubNormalPremium_2.TextLabel_48.TextStrokeTransparency = 0.000
-OutlastHubNormalPremium_2.TextLabel_48.TextXAlignment = Enum.TextXAlignment.Left
+OutlastHubNormalPremium_2.TextLabel_49.Parent = OutlastHubNormalPremium_2.TabFrame5
+OutlastHubNormalPremium_2.TextLabel_49.BackgroundColor3 = Color3.fromRGB(30, 30, 30)
+OutlastHubNormalPremium_2.TextLabel_49.BorderColor3 = Color3.fromRGB(27, 42, 53)
+OutlastHubNormalPremium_2.TextLabel_49.Position = UDim2.new(0.0261645596, 0, 0.316038549, 0)
+OutlastHubNormalPremium_2.TextLabel_49.Size = UDim2.new(0, 282, 0, 27)
+OutlastHubNormalPremium_2.TextLabel_49.Font = Enum.Font.SourceSans
+OutlastHubNormalPremium_2.TextLabel_49.Text = "HideAllUi's"
+OutlastHubNormalPremium_2.TextLabel_49.TextColor3 = Color3.fromRGB(255, 255, 255)
+OutlastHubNormalPremium_2.TextLabel_49.TextSize = 14.000
+OutlastHubNormalPremium_2.TextLabel_49.TextStrokeTransparency = 0.000
+OutlastHubNormalPremium_2.TextLabel_49.TextXAlignment = Enum.TextXAlignment.Left
 
 OutlastHubNormalPremium_2.WipButton_55.Name = "WipButton"
-OutlastHubNormalPremium_2.WipButton_55.Parent = OutlastHubNormalPremium_2.TextLabel_48
+OutlastHubNormalPremium_2.WipButton_55.Parent = OutlastHubNormalPremium_2.TextLabel_49
 OutlastHubNormalPremium_2.WipButton_55.BackgroundColor3 = Color3.fromRGB(255, 0, 0)
 OutlastHubNormalPremium_2.WipButton_55.BorderColor3 = Color3.fromRGB(27, 42, 53)
 OutlastHubNormalPremium_2.WipButton_55.Position = UDim2.new(0.90780139, 0, 0.222222224, 0)
@@ -3946,15 +3977,15 @@ OutlastHubNormalPremium_2.WipButton_55.TextSize = 14.000
 OutlastHubNormalPremium_2.UICorner_34.CornerRadius = UDim.new(0, 2)
 OutlastHubNormalPremium_2.UICorner_34.Parent = OutlastHubNormalPremium_2.WipButton_55
 
-OutlastHubNormalPremium_2.UIStroke_140.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_140.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_140.Thickness = 1.399999976158142
-OutlastHubNormalPremium_2.UIStroke_140.Parent = OutlastHubNormalPremium_2.WipButton_55
-
 OutlastHubNormalPremium_2.UIStroke_141.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
 OutlastHubNormalPremium_2.UIStroke_141.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_141.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_141.Parent = OutlastHubNormalPremium_2.TextLabel_48
+OutlastHubNormalPremium_2.UIStroke_141.Thickness = 1.399999976158142
+OutlastHubNormalPremium_2.UIStroke_141.Parent = OutlastHubNormalPremium_2.WipButton_55
+
+OutlastHubNormalPremium_2.UIStroke_142.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_142.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_142.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_142.Parent = OutlastHubNormalPremium_2.TextLabel_49
 
 OutlastHubNormalPremium_2.TabFrame6.Name = "TabFrame6"
 OutlastHubNormalPremium_2.TabFrame6.Parent = OutlastHubNormalPremium_2.Container
@@ -4030,10 +4061,10 @@ OutlastHubNormalPremium_2.Tab6Button.TextColor3 = Color3.fromRGB(255, 255, 255)
 OutlastHubNormalPremium_2.Tab6Button.TextSize = 14.000
 OutlastHubNormalPremium_2.Tab6Button.TextStrokeTransparency = 0.000
 
-OutlastHubNormalPremium_2.UIStroke_142.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_142.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_142.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_142.Parent = OutlastHubNormalPremium_2.Tab6Button
+OutlastHubNormalPremium_2.UIStroke_143.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_143.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_143.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_143.Parent = OutlastHubNormalPremium_2.Tab6Button
 
 OutlastHubNormalPremium_2.ImageLabel_8.Parent = OutlastHubNormalPremium_2.Tab6Button
 OutlastHubNormalPremium_2.ImageLabel_8.BackgroundColor3 = Color3.fromRGB(255, 255, 255)
@@ -4063,10 +4094,10 @@ OutlastHubNormalPremium_2.ImageLabel_9.Position = UDim2.new(0.048780486, 0, 0, 0
 OutlastHubNormalPremium_2.ImageLabel_9.Size = UDim2.new(0, 20, 0, 20)
 OutlastHubNormalPremium_2.ImageLabel_9.Image = "rbxassetid://12671757664"
 
-OutlastHubNormalPremium_2.UIStroke_143.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
-OutlastHubNormalPremium_2.UIStroke_143.Color = Color3.fromRGB(84, 86, 86)
-OutlastHubNormalPremium_2.UIStroke_143.Thickness = 1.7999999523162842
-OutlastHubNormalPremium_2.UIStroke_143.Parent = OutlastHubNormalPremium_2.Tab5Button
+OutlastHubNormalPremium_2.UIStroke_144.ApplyStrokeMode = Enum.ApplyStrokeMode.Border
+OutlastHubNormalPremium_2.UIStroke_144.Color = Color3.fromRGB(84, 86, 86)
+OutlastHubNormalPremium_2.UIStroke_144.Thickness = 1.7999999523162842
+OutlastHubNormalPremium_2.UIStroke_144.Parent = OutlastHubNormalPremium_2.Tab5Button
 
 OutlastHubNormalPremium_2.TabFrame7.Name = "TabFrame7"
 OutlastHubNormalPremium_2.TabFrame7.Parent = OutlastHubNormalPremium_2.Container
@@ -4192,7 +4223,7 @@ OutlastHubNormalPremium_2.TextBox_5.TextSize = 12.000
 
 -- Scripts:
 
-local function TVMRXH_fake_script() -- OutlastHubNormalPremium_2.Frame.LocalScript 
+local function LZCO_fake_script() -- OutlastHubNormalPremium_2.Frame.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Frame)
 
 	if not game:IsLoaded() then
@@ -4543,8 +4574,8 @@ local function TVMRXH_fake_script() -- OutlastHubNormalPremium_2.Frame.LocalScri
 		hookPlayerChat(player)
 	end))
 end
-coroutine.wrap(TVMRXH_fake_script)()
-local function ULGWP_fake_script() -- OutlastHubNormalPremium_2.Frame_2.LocalScript 
+coroutine.wrap(LZCO_fake_script)()
+local function XASVLA_fake_script() -- OutlastHubNormalPremium_2.Frame_2.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Frame_2)
 
 	local dragger = {}
@@ -4637,8 +4668,8 @@ local function ULGWP_fake_script() -- OutlastHubNormalPremium_2.Frame_2.LocalScr
 		end
 	end)
 end
-coroutine.wrap(ULGWP_fake_script)()
-local function GQVO_fake_script() -- OutlastHubNormalPremium_2.Frame_2.g 
+coroutine.wrap(XASVLA_fake_script)()
+local function YVNXP_fake_script() -- OutlastHubNormalPremium_2.Frame_2.g 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Frame_2)
 
 	local Players = game:GetService("Players")
@@ -4825,8 +4856,8 @@ local function GQVO_fake_script() -- OutlastHubNormalPremium_2.Frame_2.g
 		playNonAdminAnimation(LocalPlayer.Character)
 	end
 end
-coroutine.wrap(GQVO_fake_script)()
-local function BKNIO_fake_script() -- OutlastHubNormalPremium_2.Toggle.LocalScript 
+coroutine.wrap(YVNXP_fake_script)()
+local function ZLNCCNX_fake_script() -- OutlastHubNormalPremium_2.Toggle.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Toggle)
 
 	local back = script.Parent.Parent.BackGround
@@ -4856,8 +4887,8 @@ local function BKNIO_fake_script() -- OutlastHubNormalPremium_2.Toggle.LocalScri
 		end)
 	
 end
-coroutine.wrap(BKNIO_fake_script)()
-local function JIUSTFG_fake_script() -- OutlastHubNormalPremium_2.AntiFling.LocalScript 
+coroutine.wrap(ZLNCCNX_fake_script)()
+local function YRYK_fake_script() -- OutlastHubNormalPremium_2.AntiFling.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiFling)
 
 	local Players = game:GetService("Players")
@@ -4952,8 +4983,8 @@ local function JIUSTFG_fake_script() -- OutlastHubNormalPremium_2.AntiFling.Loca
 		end)
 	end)
 end
-coroutine.wrap(JIUSTFG_fake_script)()
-local function FNJJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_3.LocalScript 
+coroutine.wrap(YRYK_fake_script)()
+local function CFPAEX_fake_script() -- OutlastHubNormalPremium_2.TextLabel_3.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_3)
 
 	local Players = game:GetService("Players")
@@ -5018,8 +5049,8 @@ local function FNJJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_3.Local
 		end
 	end)
 end
-coroutine.wrap(FNJJ_fake_script)()
-local function NHYJJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_4.LocalScript 
+coroutine.wrap(CFPAEX_fake_script)()
+local function BLLD_fake_script() -- OutlastHubNormalPremium_2.TextLabel_4.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_4)
 
 	local RunService = game:GetService("RunService")
@@ -5070,8 +5101,8 @@ local function NHYJJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_4.Loca
 		end
 	end)
 end
-coroutine.wrap(NHYJJ_fake_script)()
-local function GTMT_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame.mainScript 
+coroutine.wrap(BLLD_fake_script)()
+local function BRCWGAR_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame)
 
 	local Players = game:GetService("Players")
@@ -5261,8 +5292,8 @@ local function GTMT_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame.main
 	local initialPos = (currentSpeed - MIN_SPEED) / (MAX_SPEED - MIN_SPEED)
 	updateSlider(initialPos)
 end
-coroutine.wrap(GTMT_fake_script)()
-local function NMACEY_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_2.mainScript 
+coroutine.wrap(BRCWGAR_fake_script)()
+local function XSCAANG_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_2.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_2)
 
 	local Players = game:GetService("Players")
@@ -5387,8 +5418,8 @@ local function NMACEY_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_2.
 	-- Display initial slider value
 	amountValue.Text = tostring(currentSpeed)
 end
-coroutine.wrap(NMACEY_fake_script)()
-local function RGRM_fake_script() -- OutlastHubNormalPremium_2.Godmode.LocalScript 
+coroutine.wrap(XSCAANG_fake_script)()
+local function LXHIE_fake_script() -- OutlastHubNormalPremium_2.Godmode.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Godmode)
 
 	local players = game:GetService("Players")
@@ -5578,8 +5609,8 @@ local function RGRM_fake_script() -- OutlastHubNormalPremium_2.Godmode.LocalScri
 		end
 	end)
 end
-coroutine.wrap(RGRM_fake_script)()
-local function TNWNMH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_8.LocalScript 
+coroutine.wrap(LXHIE_fake_script)()
+local function DTAJWXH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_8.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_8)
 
 	local Players = game:GetService("Players")
@@ -5654,8 +5685,8 @@ local function TNWNMH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_8.Loc
 		end)
 	end)
 end
-coroutine.wrap(TNWNMH_fake_script)()
-local function ETHDG_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_3.mainScript 
+coroutine.wrap(DTAJWXH_fake_script)()
+local function JRPGRFC_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_3.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_3)
 
 	local Players = game:GetService("Players")
@@ -5932,8 +5963,8 @@ local function ETHDG_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_3.m
 		end)
 	end
 end
-coroutine.wrap(ETHDG_fake_script)()
-local function DLDDT_fake_script() -- OutlastHubNormalPremium_2.AntiKnockDown.LocalScript 
+coroutine.wrap(JRPGRFC_fake_script)()
+local function GPLEQA_fake_script() -- OutlastHubNormalPremium_2.AntiKnockDown.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiKnockDown)
 
 	local Players = game:GetService("Players")
@@ -5971,8 +6002,8 @@ local function DLDDT_fake_script() -- OutlastHubNormalPremium_2.AntiKnockDown.Lo
 	
 	
 end
-coroutine.wrap(DLDDT_fake_script)()
-local function EFOJ_fake_script() -- OutlastHubNormalPremium_2.Headless.LocalScript 
+coroutine.wrap(GPLEQA_fake_script)()
+local function MXZP_fake_script() -- OutlastHubNormalPremium_2.Headless.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Headless)
 
 	local Players = game:GetService("Players")
@@ -6063,8 +6094,8 @@ local function EFOJ_fake_script() -- OutlastHubNormalPremium_2.Headless.LocalScr
 	-- Run once on start
 	updateHeadTransparency()
 end
-coroutine.wrap(EFOJ_fake_script)()
-local function LRWRW_fake_script() -- OutlastHubNormalPremium_2.NotifyWhenaAdminjoin.LocalScript 
+coroutine.wrap(MXZP_fake_script)()
+local function ZXLS_fake_script() -- OutlastHubNormalPremium_2.NotifyWhenaAdminjoin.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.NotifyWhenaAdminjoin)
 
 	local Players = game:GetService("Players")
@@ -6128,8 +6159,8 @@ local function LRWRW_fake_script() -- OutlastHubNormalPremium_2.NotifyWhenaAdmin
 		end)
 	end
 end
-coroutine.wrap(LRWRW_fake_script)()
-local function EVKKU_fake_script() -- OutlastHubNormalPremium_2.AntiStunWeaveOnHit.LocalScript 
+coroutine.wrap(ZXLS_fake_script)()
+local function ZPYWFPH_fake_script() -- OutlastHubNormalPremium_2.AntiStunWeaveOnHit.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiStunWeaveOnHit)
 
 	local Players = game:GetService("Players")
@@ -6179,8 +6210,8 @@ local function EVKKU_fake_script() -- OutlastHubNormalPremium_2.AntiStunWeaveOnH
 		
 	end
 end
-coroutine.wrap(EVKKU_fake_script)()
-local function YZOAHX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_4.mainScript 
+coroutine.wrap(ZPYWFPH_fake_script)()
+local function LPDX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_4.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_4)
 
 	local Players = game:GetService("Players")
@@ -6380,8 +6411,8 @@ local function YZOAHX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_4.
 		end)
 	end
 end
-coroutine.wrap(YZOAHX_fake_script)()
-local function LWELYUH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_12.LocalScript 
+coroutine.wrap(LPDX_fake_script)()
+local function SALIC_fake_script() -- OutlastHubNormalPremium_2.TextLabel_12.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_12)
 
 	local players = game:GetService("Players")
@@ -6476,8 +6507,8 @@ local function LWELYUH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_12.L
 		end
 	end)
 end
-coroutine.wrap(LWELYUH_fake_script)()
-local function GDEMW_fake_script() -- OutlastHubNormalPremium_2.UnlockCursor.LocalScript 
+coroutine.wrap(SALIC_fake_script)()
+local function WSFPPF_fake_script() -- OutlastHubNormalPremium_2.UnlockCursor.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.UnlockCursor)
 
 	local UserInputService = game:GetService("UserInputService")
@@ -6517,8 +6548,8 @@ local function GDEMW_fake_script() -- OutlastHubNormalPremium_2.UnlockCursor.Loc
 		end
 	end)
 end
-coroutine.wrap(GDEMW_fake_script)()
-local function GQOVAG_fake_script() -- OutlastHubNormalPremium_2.RainbowWeaveColor.LocalScript 
+coroutine.wrap(WSFPPF_fake_script)()
+local function QVYNAB_fake_script() -- OutlastHubNormalPremium_2.RainbowWeaveColor.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.RainbowWeaveColor)
 
 	local RunService = game:GetService("RunService")
@@ -6695,8 +6726,8 @@ local function GQOVAG_fake_script() -- OutlastHubNormalPremium_2.RainbowWeaveCol
 		end)
 	end
 end
-coroutine.wrap(GQOVAG_fake_script)()
-local function EZLS_fake_script() -- OutlastHubNormalPremium_2.Tab1Button.LocalScript 
+coroutine.wrap(QVYNAB_fake_script)()
+local function WSET_fake_script() -- OutlastHubNormalPremium_2.Tab1Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab1Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -6717,8 +6748,8 @@ local function EZLS_fake_script() -- OutlastHubNormalPremium_2.Tab1Button.LocalS
 		wait(0.1)
 	end)
 end
-coroutine.wrap(EZLS_fake_script)()
-local function JGWXD_fake_script() -- OutlastHubNormalPremium_2.Tab2Button.LocalScript 
+coroutine.wrap(WSET_fake_script)()
+local function SNIJNU_fake_script() -- OutlastHubNormalPremium_2.Tab2Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab2Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -6739,8 +6770,8 @@ local function JGWXD_fake_script() -- OutlastHubNormalPremium_2.Tab2Button.Local
 		wait(0.1)
 	end)
 end
-coroutine.wrap(JGWXD_fake_script)()
-local function JSEV_fake_script() -- OutlastHubNormalPremium_2.Tab7Button.LocalScript 
+coroutine.wrap(SNIJNU_fake_script)()
+local function TGZKOG_fake_script() -- OutlastHubNormalPremium_2.Tab7Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab7Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -6761,8 +6792,8 @@ local function JSEV_fake_script() -- OutlastHubNormalPremium_2.Tab7Button.LocalS
 		wait(0.1)
 	end)
 end
-coroutine.wrap(JSEV_fake_script)()
-local function CMUVW_fake_script() -- OutlastHubNormalPremium_2.AntiStun.LocalScript 
+coroutine.wrap(TGZKOG_fake_script)()
+local function DBFF_fake_script() -- OutlastHubNormalPremium_2.AntiStun.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiStun)
 
 	local Players = game:GetService("Players")
@@ -6798,8 +6829,8 @@ local function CMUVW_fake_script() -- OutlastHubNormalPremium_2.AntiStun.LocalSc
 		end
 	end)
 end
-coroutine.wrap(CMUVW_fake_script)()
-local function MECRCW_fake_script() -- OutlastHubNormalPremium_2.MakeEveryoneSprint.LocalScript 
+coroutine.wrap(DBFF_fake_script)()
+local function PDEJ_fake_script() -- OutlastHubNormalPremium_2.MakeEveryoneSprint.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MakeEveryoneSprint)
 
 	local Players = game:GetService("Players")
@@ -6887,8 +6918,8 @@ local function MECRCW_fake_script() -- OutlastHubNormalPremium_2.MakeEveryoneSpr
 		end
 	end)
 end
-coroutine.wrap(MECRCW_fake_script)()
-local function XZLHC_fake_script() -- OutlastHubNormalPremium_2.AutoBuy.LocalScript 
+coroutine.wrap(PDEJ_fake_script)()
+local function NDBSHCP_fake_script() -- OutlastHubNormalPremium_2.AutoBuy.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoBuy)
 
 	local Players = game:GetService("Players")
@@ -7059,8 +7090,8 @@ local function XZLHC_fake_script() -- OutlastHubNormalPremium_2.AutoBuy.LocalScr
 		end
 	end)
 end
-coroutine.wrap(XZLHC_fake_script)()
-local function MXEZUYI_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_5.mainScript 
+coroutine.wrap(NDBSHCP_fake_script)()
+local function VFGQ_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_5.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_5)
 
 	local Players = game:GetService("Players")
@@ -7216,8 +7247,8 @@ local function MXEZUYI_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_5
 	-- Run hooking routine asynchronously so it doesn't freeze UI setup
 	task.spawn(startGlobalHooking)
 end
-coroutine.wrap(MXEZUYI_fake_script)()
-local function SQZZOP_fake_script() -- OutlastHubNormalPremium_2.MouseClickTapPlayertoFling.LocalScript 
+coroutine.wrap(VFGQ_fake_script)()
+local function DTVYUVV_fake_script() -- OutlastHubNormalPremium_2.MouseClickTapPlayertoFling.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MouseClickTapPlayertoFling)
 
 	local Players = game:GetService("Players")
@@ -7638,8 +7669,8 @@ local function SQZZOP_fake_script() -- OutlastHubNormalPremium_2.MouseClickTapPl
 		handleCharacterParenting(char)
 	end)
 end
-coroutine.wrap(SQZZOP_fake_script)()
-local function HFTUOY_fake_script() -- OutlastHubNormalPremium_2.Camlock.LocalScript 
+coroutine.wrap(DTVYUVV_fake_script)()
+local function BKXY_fake_script() -- OutlastHubNormalPremium_2.Camlock.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Camlock)
 
 	local Players = game:GetService("Players")
@@ -7752,8 +7783,8 @@ local function HFTUOY_fake_script() -- OutlastHubNormalPremium_2.Camlock.LocalSc
 		end
 	end)
 end
-coroutine.wrap(HFTUOY_fake_script)()
-local function NPQMPEU_fake_script() -- OutlastHubNormalPremium_2.TextLabel_16.LocalScript 
+coroutine.wrap(BKXY_fake_script)()
+local function TNQN_fake_script() -- OutlastHubNormalPremium_2.TextLabel_16.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_16)
 
 	local Players = game:GetService("Players")
@@ -7783,8 +7814,8 @@ local function NPQMPEU_fake_script() -- OutlastHubNormalPremium_2.TextLabel_16.L
 		end
 	end)
 end
-coroutine.wrap(NPQMPEU_fake_script)()
-local function CSGQAHI_fake_script() -- OutlastHubNormalPremium_2.TextLabel_17.LocalScript 
+coroutine.wrap(TNQN_fake_script)()
+local function HJEK_fake_script() -- OutlastHubNormalPremium_2.TextLabel_17.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_17)
 
 	local Players = game:GetService("Players")
@@ -7903,8 +7934,8 @@ local function CSGQAHI_fake_script() -- OutlastHubNormalPremium_2.TextLabel_17.L
 		end
 	end)
 end
-coroutine.wrap(CSGQAHI_fake_script)()
-local function UEKKQYD_fake_script() -- OutlastHubNormalPremium_2.MakeEveryonePickThemselvesUp.LocalScript 
+coroutine.wrap(HJEK_fake_script)()
+local function BGWASUI_fake_script() -- OutlastHubNormalPremium_2.MakeEveryonePickThemselvesUp.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MakeEveryonePickThemselvesUp)
 
 	local Players = game:GetService("Players")
@@ -8161,8 +8192,8 @@ local function UEKKQYD_fake_script() -- OutlastHubNormalPremium_2.MakeEveryonePi
 		end
 	end)
 end
-coroutine.wrap(UEKKQYD_fake_script)()
-local function MSHBIT_fake_script() -- OutlastHubNormalPremium_2.AntiGlitch.LocalScript 
+coroutine.wrap(BGWASUI_fake_script)()
+local function SZRSAB_fake_script() -- OutlastHubNormalPremium_2.AntiGlitch.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiGlitch)
 
 	local Players = game:GetService("Players")
@@ -8343,8 +8374,8 @@ local function MSHBIT_fake_script() -- OutlastHubNormalPremium_2.AntiGlitch.Loca
 		end)
 	end
 end
-coroutine.wrap(MSHBIT_fake_script)()
-local function SERJH_fake_script() -- OutlastHubNormalPremium_2.ForceEmote.LocalScript 
+coroutine.wrap(SZRSAB_fake_script)()
+local function XNXJY_fake_script() -- OutlastHubNormalPremium_2.ForceEmote.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.ForceEmote)
 
 	local Players = game:GetService("Players")
@@ -8410,8 +8441,8 @@ local function SERJH_fake_script() -- OutlastHubNormalPremium_2.ForceEmote.Local
 		end
 	end)
 end
-coroutine.wrap(SERJH_fake_script)()
-local function HABWFL_fake_script() -- OutlastHubNormalPremium_2.TextLabel_19.LocalScript 
+coroutine.wrap(XNXJY_fake_script)()
+local function BMLOIH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_19.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_19)
 
 	local Players = game:GetService("Players")
@@ -8476,8 +8507,8 @@ local function HABWFL_fake_script() -- OutlastHubNormalPremium_2.TextLabel_19.Lo
 		end
 	end)
 end
-coroutine.wrap(HABWFL_fake_script)()
-local function DXUP_fake_script() -- OutlastHubNormalPremium_2.LegitAutoConnect.LocalScript 
+coroutine.wrap(BMLOIH_fake_script)()
+local function DRDSKP_fake_script() -- OutlastHubNormalPremium_2.LegitAutoConnect.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LegitAutoConnect)
 
 	local Players = game:GetService("Players")
@@ -8658,8 +8689,8 @@ local function DXUP_fake_script() -- OutlastHubNormalPremium_2.LegitAutoConnect.
 	-- Initialize class at startup
 	updateCurrentClass()
 end
-coroutine.wrap(DXUP_fake_script)()
-local function LKVXMT_fake_script() -- OutlastHubNormalPremium_2.FakeAnimationsAttack.LocalScript 
+coroutine.wrap(DRDSKP_fake_script)()
+local function DBYAHD_fake_script() -- OutlastHubNormalPremium_2.FakeAnimationsAttack.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.FakeAnimationsAttack)
 
 	local Players = game:GetService("Players")
@@ -9391,8 +9422,8 @@ local function LKVXMT_fake_script() -- OutlastHubNormalPremium_2.FakeAnimationsA
 	
 	updateCurrentClass()
 end
-coroutine.wrap(LKVXMT_fake_script)()
-local function WSFL_fake_script() -- OutlastHubNormalPremium_2.OMNI.LocalScript 
+coroutine.wrap(DBYAHD_fake_script)()
+local function VCFSIV_fake_script() -- OutlastHubNormalPremium_2.OMNI.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.OMNI)
 
 	local Players = game:GetService("Players")
@@ -9513,8 +9544,8 @@ local function WSFL_fake_script() -- OutlastHubNormalPremium_2.OMNI.LocalScript
 		end
 	end)
 end
-coroutine.wrap(WSFL_fake_script)()
-local function PXYOGJW_fake_script() -- OutlastHubNormalPremium_2.LoopSlam.LocalScript 
+coroutine.wrap(VCFSIV_fake_script)()
+local function QCCFJH_fake_script() -- OutlastHubNormalPremium_2.LoopSlam.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LoopSlam)
 
 	local Players = game:GetService("Players")
@@ -9786,8 +9817,8 @@ local function PXYOGJW_fake_script() -- OutlastHubNormalPremium_2.LoopSlam.Local
 		monitorOccupied(char)
 	end)
 end
-coroutine.wrap(PXYOGJW_fake_script)()
-local function YRFRN_fake_script() -- OutlastHubNormalPremium_2.Tab3Button.LocalScript 
+coroutine.wrap(QCCFJH_fake_script)()
+local function ERDJ_fake_script() -- OutlastHubNormalPremium_2.Tab3Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab3Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -9809,8 +9840,8 @@ local function YRFRN_fake_script() -- OutlastHubNormalPremium_2.Tab3Button.Local
 		wait(0.1)
 	end)
 end
-coroutine.wrap(YRFRN_fake_script)()
-local function JSNIDJ_fake_script() -- OutlastHubNormalPremium_2.TargetHit.LocalScript 
+coroutine.wrap(ERDJ_fake_script)()
+local function PKVZXUL_fake_script() -- OutlastHubNormalPremium_2.TargetHit.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TargetHit)
 
 	local Players = game:GetService("Players")
@@ -10332,8 +10363,8 @@ local function JSNIDJ_fake_script() -- OutlastHubNormalPremium_2.TargetHit.Local
 		end
 	end)
 end
-coroutine.wrap(JSNIDJ_fake_script)()
-local function OLYHYI_fake_script() -- OutlastHubNormalPremium_2.AutoFarm.LocalScript 
+coroutine.wrap(PKVZXUL_fake_script)()
+local function NRFNADL_fake_script() -- OutlastHubNormalPremium_2.AutoFarm.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarm)
 
 	local Players = game:GetService("Players")
@@ -10451,8 +10482,8 @@ local function OLYHYI_fake_script() -- OutlastHubNormalPremium_2.AutoFarm.LocalS
 		end)
 	end
 end
-coroutine.wrap(OLYHYI_fake_script)()
-local function IXDSOD_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_6.mainScript 
+coroutine.wrap(NRFNADL_fake_script)()
+local function ZNMQYYO_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_6.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_6)
 
 	-- Services
@@ -10769,8 +10800,8 @@ local function IXDSOD_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_6.
 	onCharacterAdded(player.Character or player.CharacterAdded:Wait())
 	player.CharacterAdded:Connect(onCharacterAdded)
 end
-coroutine.wrap(IXDSOD_fake_script)()
-local function NMJZ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_26.LocalScript 
+coroutine.wrap(ZNMQYYO_fake_script)()
+local function UGGSOX_fake_script() -- OutlastHubNormalPremium_2.TextLabel_26.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_26)
 
 	--[[local playersService = game:GetService("Players")
@@ -11136,8 +11167,8 @@ local function NMJZ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_26.Loca
 		end)
 	end
 end
-coroutine.wrap(NMJZ_fake_script)()
-local function MMIBQCP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_27.LocalScript 
+coroutine.wrap(UGGSOX_fake_script)()
+local function NQWAQA_fake_script() -- OutlastHubNormalPremium_2.TextLabel_27.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_27)
 
 	local Players = game:GetService("Players")
@@ -11223,8 +11254,8 @@ local function MMIBQCP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_27.L
 	button.MouseButton1Click:Connect(toggleButton)
 	button.TouchTap:Connect(toggleButton)
 end
-coroutine.wrap(MMIBQCP_fake_script)()
-local function AOWFXRP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_28.LocalScript 
+coroutine.wrap(NQWAQA_fake_script)()
+local function VVANPUY_fake_script() -- OutlastHubNormalPremium_2.TextLabel_28.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_28)
 
 	local parentRoot = script.Parent
@@ -11276,8 +11307,8 @@ local function AOWFXRP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_28.L
 		end)
 	end
 end
-coroutine.wrap(AOWFXRP_fake_script)()
-local function ZHIUVB_fake_script() -- OutlastHubNormalPremium_2.AutoFarmKills.mainScript 
+coroutine.wrap(VVANPUY_fake_script)()
+local function RNUJD_fake_script() -- OutlastHubNormalPremium_2.AutoFarmKills.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarmKills)
 
 	local Players = game:GetService("Players")
@@ -11794,8 +11825,8 @@ local function ZHIUVB_fake_script() -- OutlastHubNormalPremium_2.AutoFarmKills.m
 		end
 	end)
 end
-coroutine.wrap(ZHIUVB_fake_script)()
-local function XECYPMR_fake_script() -- OutlastHubNormalPremium_2.TargetSlam.LocalScript 
+coroutine.wrap(RNUJD_fake_script)()
+local function VLGCHC_fake_script() -- OutlastHubNormalPremium_2.TargetSlam.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TargetSlam)
 
 	local Players = game:GetService("Players")
@@ -12029,8 +12060,8 @@ local function XECYPMR_fake_script() -- OutlastHubNormalPremium_2.TargetSlam.Loc
 		end
 	end)
 end
-coroutine.wrap(XECYPMR_fake_script)()
-local function OIDRTQX_fake_script() -- OutlastHubNormalPremium_2.TextLabel_30.LocalScript 
+coroutine.wrap(VLGCHC_fake_script)()
+local function ACSKUP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_30.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_30)
 
 	local parentRoot = script.Parent
@@ -12055,8 +12086,8 @@ local function OIDRTQX_fake_script() -- OutlastHubNormalPremium_2.TextLabel_30.L
 		end)
 	end
 end
-coroutine.wrap(OIDRTQX_fake_script)()
-local function QACP_fake_script() -- OutlastHubNormalPremium_2.AutoFarmBoss.mainScript 
+coroutine.wrap(ACSKUP_fake_script)()
+local function OIVMC_fake_script() -- OutlastHubNormalPremium_2.AutoFarmBoss.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarmBoss)
 
 	local Players = game:GetService("Players")
@@ -12165,8 +12196,8 @@ local function QACP_fake_script() -- OutlastHubNormalPremium_2.AutoFarmBoss.main
 		end
 	end)
 end
-coroutine.wrap(QACP_fake_script)()
-local function ZRHBTHU_fake_script() -- OutlastHubNormalPremium_2.AutoFarmHeavys.mainScript 
+coroutine.wrap(OIVMC_fake_script)()
+local function VDZHB_fake_script() -- OutlastHubNormalPremium_2.AutoFarmHeavys.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarmHeavys)
 
 	local Players = game:GetService("Players")
@@ -12322,8 +12353,8 @@ local function ZRHBTHU_fake_script() -- OutlastHubNormalPremium_2.AutoFarmHeavys
 	end
 	player.CharacterAdded:Connect(onCharacterAdded)
 end
-coroutine.wrap(ZRHBTHU_fake_script)()
-local function FRTTD_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_7.mainScript 
+coroutine.wrap(VDZHB_fake_script)()
+local function VMSRX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_7.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_7)
 
 	local slider = script.Parent
@@ -12440,8 +12471,8 @@ local function FRTTD_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_7.m
 		end)
 	end
 end
-coroutine.wrap(FRTTD_fake_script)()
-local function WLNX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_8.mainScript 
+coroutine.wrap(VMSRX_fake_script)()
+local function LBLTKVQ_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_8.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_8)
 
 	local Players = game:GetService("Players")
@@ -12659,8 +12690,8 @@ local function WLNX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_8.ma
 		end)
 	end
 end
-coroutine.wrap(WLNX_fake_script)()
-local function TSCXNFG_fake_script() -- OutlastHubNormalPremium_2.TextLabel_37.LocalScript 
+coroutine.wrap(LBLTKVQ_fake_script)()
+local function YEGR_fake_script() -- OutlastHubNormalPremium_2.TextLabel_37.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_37)
 
 	local Players = game:GetService("Players")
@@ -12716,8 +12747,8 @@ local function TSCXNFG_fake_script() -- OutlastHubNormalPremium_2.TextLabel_37.L
 		button.BackgroundColor3 = Toggle and onColor or offColor
 	end)
 end
-coroutine.wrap(TSCXNFG_fake_script)()
-local function RIRNJ_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_9.mainScript 
+coroutine.wrap(YEGR_fake_script)()
+local function RACTUI_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_9.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_9)
 
 	local Players = game:GetService("Players")
@@ -12932,8 +12963,8 @@ local function RIRNJ_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_9.m
 		end)
 	end
 end
-coroutine.wrap(RIRNJ_fake_script)()
-local function PEGNLGW_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_10.mainScript 
+coroutine.wrap(RACTUI_fake_script)()
+local function BNASB_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_10.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_10)
 
 	local Players = game:GetService("Players")
@@ -13214,8 +13245,8 @@ local function PEGNLGW_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_1
 	-- Initialize slider visually to default size WITHOUT changing player hitboxes
 	updateSlider((currentSize - MIN_SIZE) / (MAX_SIZE - MIN_SIZE), true)
 end
-coroutine.wrap(PEGNLGW_fake_script)()
-local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScript 
+coroutine.wrap(BNASB_fake_script)()
+local function CKRKZ_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoHit)
 
 	local Players = game:GetService("Players")
@@ -13223,6 +13254,7 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	
 	local player = Players.LocalPlayer
 	local button = script.Parent:WaitForChild("WipButton")
+	local ignoreButton = script.Parent:FindFirstChild("Ignore")
 	local delayBox = script.Parent:WaitForChild("Delay")
 	local rangeBox: TextBox? = nil
 	
@@ -13241,9 +13273,18 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 		button.BackgroundColor3 = offColor
 	end
 	
-	local minDelay = 0.24
+	local ignoreRagdollToggle = false
+	local ragdollRecoveryDelay = 0.21
+	local ragdollClearedAt: number? = nil
+	
+	if ignoreButton and ignoreButton:IsA("GuiButton") then
+		ignoreButton.Active = true
+		ignoreButton.BackgroundColor3 = offColor
+	end
+	
+	local minDelay = 0.25
 	local maxDelay = 0.5
-	local attackInterval = 0.24
+	local attackInterval = 0.25
 	local scanInterval = 0.1
 	local hitsPerCycle = 1
 	local doubleStrikeGap = 0
@@ -13259,8 +13300,8 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	local currentHand = "RightHand"
 	
 	local minRange = 1
-	local maxRange = 7
-	local TargetR = 7
+	local maxRange = 4
+	local TargetR = 4
 	
 	local humanoid: Humanoid? = nil
 	local character: Model? = nil
@@ -13307,6 +13348,37 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 			hum = nil
 		end
 		return char, hum
+	end
+	
+	local function getActiveCharacterAndHumanoid(plr: Player?): (Model?, Humanoid?)
+		if not plr then
+			return nil, nil
+		end
+		local char = plr.Character
+		if not char or not char.Parent then
+			return nil, nil
+		end
+		local hum = char:FindFirstChildOfClass("Humanoid")
+		if not hum or not hum.Parent then
+			return char, nil
+		end
+		return char, hum
+	end
+	
+	local function isHumanoidAlive(hum: Humanoid?): boolean
+		if not hum or not hum.Parent then
+			return false
+		end
+		if hum.Health <= 0 then
+			return false
+		end
+		local ok, state = pcall(function()
+			return hum:GetState()
+		end)
+		if ok and state == Enum.HumanoidStateType.Dead then
+			return false
+		end
+		return true
 	end
 	
 	local function updateRangeFromBox()
@@ -13370,14 +13442,23 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 		return tool ~= nil and tool:IsA("Tool")
 	end
 	
-	local function isRagdolled(): boolean
-		local char, hum = getLiveCharacterAndHumanoid()
+	local function isRagdolled(targetChar: Model?, targetHum: Humanoid?): boolean
+		local char, hum = targetChar, targetHum
+		if char == nil and hum == nil then
+			char, hum = getLiveCharacterAndHumanoid()
+		else
+			hum = hum or (char and char:FindFirstChildOfClass("Humanoid"))
+		end
 		if not char then return false end
 	
 		if hum then
-			local state = hum:GetState()
-			if RAGDOLL_STATES[state] or string.find(string.lower(state.Name), "ragdoll", 1, true) then
-				return true
+			local ok, state = pcall(function()
+				return hum:GetState()
+			end)
+			if ok and state then
+				if RAGDOLL_STATES[state] or string.find(string.lower(state.Name), "ragdoll", 1, true) then
+					return true
+				end
 			end
 			if hum.PlatformStand then
 				return true
@@ -13404,6 +13485,38 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 			if desc:IsA("BallSocketConstraint") and desc.Enabled then
 				return true
 			end
+		end
+	
+		return false
+	end
+	
+	local function isTargetRagdolled(target: Player?): boolean
+		if not ignoreRagdollToggle or not target then
+			return false
+		end
+		local tChar, tHum = getActiveCharacterAndHumanoid(target)
+		if not tChar or not tHum or not isHumanoidAlive(tHum) then
+			return false
+		end
+		return isRagdolled(tChar, tHum)
+	end
+	
+	local function shouldBlockForIgnoreRagdoll(now: number): boolean
+		if not ignoreRagdollToggle then
+			ragdollClearedAt = nil
+			return false
+		end
+	
+		if isRagdolled() then
+			ragdollClearedAt = nil
+			return true
+		end
+	
+		if ragdollClearedAt ~= nil then
+			if (now - ragdollClearedAt) < ragdollRecoveryDelay then
+				return true
+			end
+			ragdollClearedAt = nil
 		end
 	
 		return false
@@ -13475,7 +13588,7 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	
 	local function playNextClassAnimation()
 		local char, hum = getLiveCharacterAndHumanoid()
-		if not char or not isFightToolEquipped() or isRagdolled() then return end
+		if not char or not isFightToolEquipped() or shouldBlockForIgnoreRagdoll(os.clock()) then return end
 	
 		local animator = hum and hum:FindFirstChildOfClass("Animator")
 		if not animator then return end
@@ -13576,14 +13689,22 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	end
 	
 	local function isTargetInRange(target, myRefPart: BasePart?): boolean
-		if not target or not myRefPart or not target.Character or not target.Character.Parent then
+		if not target or not myRefPart then
 			return false
 		end
 		if isFriendCached(target.UserId) then
 			return false
 		end
 	
-		local tRefPart = getReferencePart(target.Character)
+		local tChar, tHum = getActiveCharacterAndHumanoid(target)
+		if not tChar or not isHumanoidAlive(tHum) then
+			return false
+		end
+		if isTargetRagdolled(target) then
+			return false
+		end
+	
+		local tRefPart = getReferencePart(tChar)
 		if not tRefPart then
 			return false
 		end
@@ -13598,10 +13719,10 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 		local closestDist = TargetR + 1e-6
 	
 		for _, plr in ipairs(Players:GetPlayers()) do
-			if plr ~= player and plr.Character and plr.Character.Parent and not isFriendCached(plr.UserId) then
-				local hum = plr.Character:FindFirstChildOfClass("Humanoid")
-				local tRefPart = getReferencePart(plr.Character)
-				if hum and tRefPart and hum.Health <= attackHealthThreshold then
+			if plr ~= player and not isFriendCached(plr.UserId) then
+				local tChar, hum = getActiveCharacterAndHumanoid(plr)
+				local tRefPart = getReferencePart(tChar)
+				if tChar and isHumanoidAlive(hum) and not isTargetRagdolled(plr) and tRefPart and hum.Health <= attackHealthThreshold then
 					local dist = (tRefPart.Position - myRefPart.Position).Magnitude
 					if dist <= TargetR then
 						if dist < closestDist or (math.abs(dist - closestDist) < 1e-4 and chosenTarget and plr.UserId < chosenTarget.UserId) then
@@ -13634,14 +13755,14 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	local function executeSingleStrike(target, swingRemote: RemoteEvent, hitReportRemote: RemoteEvent): boolean
 		local liveChar = getLiveCharacterAndHumanoid()
 		local myRefPart = getReferencePart(liveChar)
-		if not myRefPart or not isFightToolEquipped() or isRagdolled() then
+		if not myRefPart or not isFightToolEquipped() or shouldBlockForIgnoreRagdoll(os.clock()) then
 			return false
 		end
 		if not isTargetInRange(target, myRefPart) then
 			return false
 		end
 	
-		local tChar = target.Character
+		local tChar = getActiveCharacterAndHumanoid(target)
 		local tRefPart = getReferencePart(tChar)
 		if not tChar or not tRefPart then
 			return false
@@ -13659,7 +13780,7 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	
 		local updatedChar = getLiveCharacterAndHumanoid()
 		local updatedMyRef = getReferencePart(updatedChar)
-		if not updatedMyRef or not isFightToolEquipped() or isRagdolled() or not isTargetInRange(target, updatedMyRef) then
+		if not updatedMyRef or not isFightToolEquipped() or shouldBlockForIgnoreRagdoll(os.clock()) or not isTargetInRange(target, updatedMyRef) then
 			return false
 		end
 	
@@ -13668,7 +13789,7 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	end
 	
 	local function performAttack(target, myRefPart: BasePart)
-		if not isFightToolEquipped() or isRagdolled() then return end
+		if not isFightToolEquipped() or shouldBlockForIgnoreRagdoll(os.clock()) then return end
 		if not isTargetInRange(target, myRefPart) then return end
 	
 		local swingRemote, hitReportRemote = getCombatRemotes()
@@ -13692,21 +13813,40 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 		task.spawn(function()
 			local lastAttackTime = 0
 			local lastScanTime = 0
+			local wasRagdolled = false
 	
 			while Toggle do
 				if not isFightToolEquipped() then
 					clearActiveTrack()
+					wasRagdolled = false
+					ragdollClearedAt = nil
 					task.wait(0.05)
 					continue
 				end
 	
-				if isRagdolled() then
-					clearActiveTrack()
-					task.wait(0.03)
-					continue
-				end
-	
 				local now = os.clock()
+	
+				if ignoreRagdollToggle then
+					local currentlyRagdolled = isRagdolled()
+					if currentlyRagdolled then
+						wasRagdolled = true
+						ragdollClearedAt = nil
+						clearActiveTrack()
+						task.wait(0.03)
+						continue
+					elseif wasRagdolled then
+						wasRagdolled = false
+						ragdollClearedAt = now
+					end
+	
+					if ragdollClearedAt ~= nil and (now - ragdollClearedAt) < ragdollRecoveryDelay then
+						task.wait(0.03)
+						continue
+					end
+				else
+					wasRagdolled = false
+					ragdollClearedAt = nil
+				end
 	
 				if now - lastScanTime >= scanInterval then
 					lastScanTime = now
@@ -13743,9 +13883,21 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 		end)
 	end
 	
+	if ignoreButton and ignoreButton:IsA("GuiButton") then
+		ignoreButton.MouseButton1Click:Connect(function()
+			ignoreRagdollToggle = not ignoreRagdollToggle
+			ignoreButton.BackgroundColor3 = ignoreRagdollToggle and onColor or offColor
+			ragdollClearedAt = nil
+			if ignoreRagdollToggle and isRagdolled() then
+				clearActiveTrack()
+			end
+		end)
+	end
+	
 	local function onCharacterAdded(char: Model)
 		disconnectCharConnections()
 		clearActiveTrack()
+		ragdollClearedAt = nil
 	
 		character = char
 		humanoid = char:FindFirstChildOfClass("Humanoid")
@@ -13755,6 +13907,7 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 			humanoid = hum
 			table.insert(charConnections, hum.Died:Connect(function()
 				clearActiveTrack()
+				ragdollClearedAt = nil
 				if humanoid == hum then
 					humanoid = nil
 				end
@@ -13775,6 +13928,7 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	player.CharacterRemoving:Connect(function(removedChar)
 		disconnectCharConnections()
 		clearActiveTrack()
+		ragdollClearedAt = nil
 		if character == removedChar then
 			character = nil
 			humanoid = nil
@@ -13789,8 +13943,8 @@ local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScri
 	updateRangeFromBox()
 	updateDelayFromBox()
 end
-coroutine.wrap(UFAX_fake_script)()
-local function EBKBQPU_fake_script() -- OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.LocalScript 
+coroutine.wrap(CKRKZ_fake_script)()
+local function LQXA_fake_script() -- OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill)
 
 	local Players = game:GetService("Players")
@@ -14191,8 +14345,8 @@ local function EBKBQPU_fake_script() -- OutlastHubNormalPremium_2.MouseClickTouc
 		animStep = 1
 	end)
 end
-coroutine.wrap(EBKBQPU_fake_script)()
-local function DTKB_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_11.mainScript 
+coroutine.wrap(LQXA_fake_script)()
+local function LFGMXN_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_11.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_11)
 
 	local Players = game:GetService("Players")
@@ -14351,8 +14505,8 @@ local function DTKB_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_11.m
 		end)
 	end
 end
-coroutine.wrap(DTKB_fake_script)()
-local function RETZM_fake_script() -- OutlastHubNormalPremium_2.Tab4Button.LocalScript 
+coroutine.wrap(LFGMXN_fake_script)()
+local function JMAOBXP_fake_script() -- OutlastHubNormalPremium_2.Tab4Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab4Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -14373,9 +14527,9 @@ local function RETZM_fake_script() -- OutlastHubNormalPremium_2.Tab4Button.Local
 		wait(0.1)
 	end)
 end
-coroutine.wrap(RETZM_fake_script)()
-local function FPQH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_43.LocalScript 
-	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_43)
+coroutine.wrap(JMAOBXP_fake_script)()
+local function RBYRM_fake_script() -- OutlastHubNormalPremium_2.TextLabel_44.LocalScript 
+	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_44)
 
 	local Toggle = false
 	local Players = game:GetService("Players")
@@ -14396,9 +14550,9 @@ local function FPQH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_43.Loca
 	
 	button.MouseButton1Click:Connect(toggleAntiVoid)
 end
-coroutine.wrap(FPQH_fake_script)()
-local function NJRIJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_44.LocalScript 
-	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_44)
+coroutine.wrap(RBYRM_fake_script)()
+local function LZBLMPB_fake_script() -- OutlastHubNormalPremium_2.TextLabel_45.LocalScript 
+	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_45)
 
 	local Toggle = false
 	local VirtualUser = game:GetService("VirtualUser")
@@ -14428,8 +14582,8 @@ local function NJRIJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_44.Loc
 	button.MouseButton1Click:Connect(toggleAntiAFK)
 	
 end
-coroutine.wrap(NJRIJ_fake_script)()
-local function ZHNDXQL_fake_script() -- OutlastHubNormalPremium_2.Rejoin.LocalScript 
+coroutine.wrap(LZBLMPB_fake_script)()
+local function RMORC_fake_script() -- OutlastHubNormalPremium_2.Rejoin.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Rejoin)
 
 	local button = script.Parent
@@ -14460,9 +14614,9 @@ local function ZHNDXQL_fake_script() -- OutlastHubNormalPremium_2.Rejoin.LocalSc
 	end)
 	
 end
-coroutine.wrap(ZHNDXQL_fake_script)()
-local function QTPZS_fake_script() -- OutlastHubNormalPremium_2.TextLabel_45.LocalScript 
-	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_45)
+coroutine.wrap(RMORC_fake_script)()
+local function TKQA_fake_script() -- OutlastHubNormalPremium_2.TextLabel_46.LocalScript 
+	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_46)
 
 	local Toggle = false
 	local Players = game:GetService("Players")
@@ -14508,9 +14662,9 @@ local function QTPZS_fake_script() -- OutlastHubNormalPremium_2.TextLabel_45.Loc
 	
 	button.MouseButton1Click:Connect(h)
 end
-coroutine.wrap(QTPZS_fake_script)()
-local function BWON_fake_script() -- OutlastHubNormalPremium_2.TextLabel_46.LocalScript 
-	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_46)
+coroutine.wrap(TKQA_fake_script)()
+local function TZBEW_fake_script() -- OutlastHubNormalPremium_2.TextLabel_47.LocalScript 
+	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_47)
 
 	--[[local Toggle = false
 	local button = script.Parent:FindFirstChild("WipButton")
@@ -14669,8 +14823,8 @@ local function BWON_fake_script() -- OutlastHubNormalPremium_2.TextLabel_46.Loca
 	
 	button.MouseButton1Click:Connect(h)
 end
-coroutine.wrap(BWON_fake_script)()
-local function XGRCECX_fake_script() -- OutlastHubNormalPremium_2.TeleportToAll.LocalScript 
+coroutine.wrap(TZBEW_fake_script)()
+local function DSETSA_fake_script() -- OutlastHubNormalPremium_2.TeleportToAll.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TeleportToAll)
 
 	local plrs = game:GetService("Players")
@@ -14799,9 +14953,9 @@ local function XGRCECX_fake_script() -- OutlastHubNormalPremium_2.TeleportToAll.
 		end
 	end)
 end
-coroutine.wrap(XGRCECX_fake_script)()
-local function PDAVHQM_fake_script() -- OutlastHubNormalPremium_2.TextLabel_48.LocalScript 
-	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_48)
+coroutine.wrap(DSETSA_fake_script)()
+local function FZOG_fake_script() -- OutlastHubNormalPremium_2.TextLabel_49.LocalScript 
+	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_49)
 
 	local Players = game:GetService("Players")
 	local LocalPlayer = Players.LocalPlayer
@@ -14832,8 +14986,8 @@ local function PDAVHQM_fake_script() -- OutlastHubNormalPremium_2.TextLabel_48.L
 	
 	button.MouseButton1Click:Connect(h)
 end
-coroutine.wrap(PDAVHQM_fake_script)()
-local function RETB_fake_script() -- OutlastHubNormalPremium_2.LunchRoom.LocalScript 
+coroutine.wrap(FZOG_fake_script)()
+local function SWLIG_fake_script() -- OutlastHubNormalPremium_2.LunchRoom.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LunchRoom)
 
 	local Players = game:GetService("Players")
@@ -14862,8 +15016,8 @@ local function RETB_fake_script() -- OutlastHubNormalPremium_2.LunchRoom.LocalSc
 		end
 	end)
 end
-coroutine.wrap(RETB_fake_script)()
-local function MAXVVRM_fake_script() -- OutlastHubNormalPremium_2.BasketBallCourt.LocalScript 
+coroutine.wrap(SWLIG_fake_script)()
+local function DNHQPQ_fake_script() -- OutlastHubNormalPremium_2.BasketBallCourt.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.BasketBallCourt)
 
 	
@@ -14899,8 +15053,8 @@ local function MAXVVRM_fake_script() -- OutlastHubNormalPremium_2.BasketBallCour
 	
 	
 end
-coroutine.wrap(MAXVVRM_fake_script)()
-local function LGNMMLN_fake_script() -- OutlastHubNormalPremium_2.Outside.LocalScript 
+coroutine.wrap(DNHQPQ_fake_script)()
+local function RJDNE_fake_script() -- OutlastHubNormalPremium_2.Outside.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Outside)
 
 	
@@ -14933,8 +15087,8 @@ local function LGNMMLN_fake_script() -- OutlastHubNormalPremium_2.Outside.LocalS
 	
 	
 end
-coroutine.wrap(LGNMMLN_fake_script)()
-local function XDNJFFW_fake_script() -- OutlastHubNormalPremium_2.LeaderboardArea.LocalScript 
+coroutine.wrap(RJDNE_fake_script)()
+local function ALLH_fake_script() -- OutlastHubNormalPremium_2.LeaderboardArea.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LeaderboardArea)
 
 	
@@ -14970,8 +15124,8 @@ local function XDNJFFW_fake_script() -- OutlastHubNormalPremium_2.LeaderboardAre
 	
 	
 end
-coroutine.wrap(XDNJFFW_fake_script)()
-local function LSIEXVY_fake_script() -- OutlastHubNormalPremium_2.BathroomArea.LocalScript 
+coroutine.wrap(ALLH_fake_script)()
+local function QMXGAR_fake_script() -- OutlastHubNormalPremium_2.BathroomArea.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.BathroomArea)
 
 	
@@ -15007,8 +15161,8 @@ local function LSIEXVY_fake_script() -- OutlastHubNormalPremium_2.BathroomArea.L
 	
 	
 end
-coroutine.wrap(LSIEXVY_fake_script)()
-local function SMJT_fake_script() -- OutlastHubNormalPremium_2.Tab6Button.LocalScript 
+coroutine.wrap(QMXGAR_fake_script)()
+local function XPWKMLL_fake_script() -- OutlastHubNormalPremium_2.Tab6Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab6Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -15029,8 +15183,8 @@ local function SMJT_fake_script() -- OutlastHubNormalPremium_2.Tab6Button.LocalS
 		wait(0.1)
 	end)
 end
-coroutine.wrap(SMJT_fake_script)()
-local function ICBQ_fake_script() -- OutlastHubNormalPremium_2.Tab5Button.LocalScript 
+coroutine.wrap(XPWKMLL_fake_script)()
+local function NGVMFBI_fake_script() -- OutlastHubNormalPremium_2.Tab5Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab5Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -15051,8 +15205,8 @@ local function ICBQ_fake_script() -- OutlastHubNormalPremium_2.Tab5Button.LocalS
 		wait(0.1)
 	end)
 end
-coroutine.wrap(ICBQ_fake_script)()
-local function IBDBMGI_fake_script() -- OutlastHubNormalPremium_2.idk.LocalScript 
+coroutine.wrap(NGVMFBI_fake_script)()
+local function TTYC_fake_script() -- OutlastHubNormalPremium_2.idk.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk)
 
 	
@@ -15151,8 +15305,8 @@ local function IBDBMGI_fake_script() -- OutlastHubNormalPremium_2.idk.LocalScrip
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(IBDBMGI_fake_script)()
-local function BOENQQK_fake_script() -- OutlastHubNormalPremium_2.idk_2.LocalScript 
+coroutine.wrap(TTYC_fake_script)()
+local function FBENKYD_fake_script() -- OutlastHubNormalPremium_2.idk_2.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_2)
 
 	
@@ -15253,8 +15407,8 @@ local function BOENQQK_fake_script() -- OutlastHubNormalPremium_2.idk_2.LocalScr
 	end
 	
 end
-coroutine.wrap(BOENQQK_fake_script)()
-local function GHNEZIZ_fake_script() -- OutlastHubNormalPremium_2.idk_3.LocalScript 
+coroutine.wrap(FBENKYD_fake_script)()
+local function OUPFUSQ_fake_script() -- OutlastHubNormalPremium_2.idk_3.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_3)
 
 	local Players = game:GetService("Players")
@@ -15352,8 +15506,8 @@ local function GHNEZIZ_fake_script() -- OutlastHubNormalPremium_2.idk_3.LocalScr
 	end
 	
 end
-coroutine.wrap(GHNEZIZ_fake_script)()
-local function AMNUKCN_fake_script() -- OutlastHubNormalPremium_2.idk_4.LocalScript 
+coroutine.wrap(OUPFUSQ_fake_script)()
+local function YTACXWC_fake_script() -- OutlastHubNormalPremium_2.idk_4.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_4)
 
 	local Players = game:GetService("Players")
@@ -15450,8 +15604,8 @@ local function AMNUKCN_fake_script() -- OutlastHubNormalPremium_2.idk_4.LocalScr
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(AMNUKCN_fake_script)()
-local function EWJZ_fake_script() -- OutlastHubNormalPremium_2.idk_5.LocalScript 
+coroutine.wrap(YTACXWC_fake_script)()
+local function DLPUL_fake_script() -- OutlastHubNormalPremium_2.idk_5.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_5)
 
 	
@@ -15555,8 +15709,8 @@ local function EWJZ_fake_script() -- OutlastHubNormalPremium_2.idk_5.LocalScript
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(EWJZ_fake_script)()
-local function KJKNSKC_fake_script() -- OutlastHubNormalPremium_2.idk_6.LocalScript 
+coroutine.wrap(DLPUL_fake_script)()
+local function XVUBYNY_fake_script() -- OutlastHubNormalPremium_2.idk_6.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_6)
 
 	
@@ -15655,8 +15809,8 @@ local function KJKNSKC_fake_script() -- OutlastHubNormalPremium_2.idk_6.LocalScr
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(KJKNSKC_fake_script)()
-local function UIIF_fake_script() -- OutlastHubNormalPremium_2.idk_7.LocalScript 
+coroutine.wrap(XVUBYNY_fake_script)()
+local function KSCFKFO_fake_script() -- OutlastHubNormalPremium_2.idk_7.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_7)
 
 	
@@ -15754,8 +15908,8 @@ local function UIIF_fake_script() -- OutlastHubNormalPremium_2.idk_7.LocalScript
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(UIIF_fake_script)()
-local function GPRLBCA_fake_script() -- OutlastHubNormalPremium_2.idk_8.LocalScript 
+coroutine.wrap(KSCFKFO_fake_script)()
+local function NIXSAZA_fake_script() -- OutlastHubNormalPremium_2.idk_8.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_8)
 
 	
@@ -15856,8 +16010,8 @@ local function GPRLBCA_fake_script() -- OutlastHubNormalPremium_2.idk_8.LocalScr
 	
 	
 end
-coroutine.wrap(GPRLBCA_fake_script)()
-local function VCEKS_fake_script() -- OutlastHubNormalPremium_2.idk_9.LocalScript 
+coroutine.wrap(NIXSAZA_fake_script)()
+local function OKKGD_fake_script() -- OutlastHubNormalPremium_2.idk_9.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_9)
 
 	
@@ -15961,4 +16115,4 @@ local function VCEKS_fake_script() -- OutlastHubNormalPremium_2.idk_9.LocalScrip
 	
 	
 end
-coroutine.wrap(VCEKS_fake_script)()
+coroutine.wrap(OKKGD_fake_script)()
