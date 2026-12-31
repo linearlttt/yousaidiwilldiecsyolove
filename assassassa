@@ -4192,7 +4192,7 @@ OutlastHubNormalPremium_2.TextBox_5.TextSize = 12.000
 
 -- Scripts:
 
-local function WIIU_fake_script() -- OutlastHubNormalPremium_2.Frame.LocalScript 
+local function TVMRXH_fake_script() -- OutlastHubNormalPremium_2.Frame.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Frame)
 
 	if not game:IsLoaded() then
@@ -4543,8 +4543,8 @@ local function WIIU_fake_script() -- OutlastHubNormalPremium_2.Frame.LocalScript
 		hookPlayerChat(player)
 	end))
 end
-coroutine.wrap(WIIU_fake_script)()
-local function BEPAECW_fake_script() -- OutlastHubNormalPremium_2.Frame_2.LocalScript 
+coroutine.wrap(TVMRXH_fake_script)()
+local function ULGWP_fake_script() -- OutlastHubNormalPremium_2.Frame_2.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Frame_2)
 
 	local dragger = {}
@@ -4637,8 +4637,8 @@ local function BEPAECW_fake_script() -- OutlastHubNormalPremium_2.Frame_2.LocalS
 		end
 	end)
 end
-coroutine.wrap(BEPAECW_fake_script)()
-local function VLLUUVT_fake_script() -- OutlastHubNormalPremium_2.Frame_2.g 
+coroutine.wrap(ULGWP_fake_script)()
+local function GQVO_fake_script() -- OutlastHubNormalPremium_2.Frame_2.g 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Frame_2)
 
 	local Players = game:GetService("Players")
@@ -4825,8 +4825,8 @@ local function VLLUUVT_fake_script() -- OutlastHubNormalPremium_2.Frame_2.g
 		playNonAdminAnimation(LocalPlayer.Character)
 	end
 end
-coroutine.wrap(VLLUUVT_fake_script)()
-local function EIMXGAF_fake_script() -- OutlastHubNormalPremium_2.Toggle.LocalScript 
+coroutine.wrap(GQVO_fake_script)()
+local function BKNIO_fake_script() -- OutlastHubNormalPremium_2.Toggle.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Toggle)
 
 	local back = script.Parent.Parent.BackGround
@@ -4856,8 +4856,8 @@ local function EIMXGAF_fake_script() -- OutlastHubNormalPremium_2.Toggle.LocalSc
 		end)
 	
 end
-coroutine.wrap(EIMXGAF_fake_script)()
-local function KSTX_fake_script() -- OutlastHubNormalPremium_2.AntiFling.LocalScript 
+coroutine.wrap(BKNIO_fake_script)()
+local function JIUSTFG_fake_script() -- OutlastHubNormalPremium_2.AntiFling.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiFling)
 
 	local Players = game:GetService("Players")
@@ -4952,8 +4952,8 @@ local function KSTX_fake_script() -- OutlastHubNormalPremium_2.AntiFling.LocalSc
 		end)
 	end)
 end
-coroutine.wrap(KSTX_fake_script)()
-local function EEEN_fake_script() -- OutlastHubNormalPremium_2.TextLabel_3.LocalScript 
+coroutine.wrap(JIUSTFG_fake_script)()
+local function FNJJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_3.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_3)
 
 	local Players = game:GetService("Players")
@@ -5018,8 +5018,8 @@ local function EEEN_fake_script() -- OutlastHubNormalPremium_2.TextLabel_3.Local
 		end
 	end)
 end
-coroutine.wrap(EEEN_fake_script)()
-local function JRCFT_fake_script() -- OutlastHubNormalPremium_2.TextLabel_4.LocalScript 
+coroutine.wrap(FNJJ_fake_script)()
+local function NHYJJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_4.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_4)
 
 	local RunService = game:GetService("RunService")
@@ -5070,8 +5070,8 @@ local function JRCFT_fake_script() -- OutlastHubNormalPremium_2.TextLabel_4.Loca
 		end
 	end)
 end
-coroutine.wrap(JRCFT_fake_script)()
-local function MMWEH_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame.mainScript 
+coroutine.wrap(NHYJJ_fake_script)()
+local function GTMT_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame)
 
 	local Players = game:GetService("Players")
@@ -5261,8 +5261,8 @@ local function MMWEH_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame.mai
 	local initialPos = (currentSpeed - MIN_SPEED) / (MAX_SPEED - MIN_SPEED)
 	updateSlider(initialPos)
 end
-coroutine.wrap(MMWEH_fake_script)()
-local function TCOVQS_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_2.mainScript 
+coroutine.wrap(GTMT_fake_script)()
+local function NMACEY_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_2.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_2)
 
 	local Players = game:GetService("Players")
@@ -5387,8 +5387,8 @@ local function TCOVQS_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_2.
 	-- Display initial slider value
 	amountValue.Text = tostring(currentSpeed)
 end
-coroutine.wrap(TCOVQS_fake_script)()
-local function UIOT_fake_script() -- OutlastHubNormalPremium_2.Godmode.LocalScript 
+coroutine.wrap(NMACEY_fake_script)()
+local function RGRM_fake_script() -- OutlastHubNormalPremium_2.Godmode.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Godmode)
 
 	local players = game:GetService("Players")
@@ -5578,8 +5578,8 @@ local function UIOT_fake_script() -- OutlastHubNormalPremium_2.Godmode.LocalScri
 		end
 	end)
 end
-coroutine.wrap(UIOT_fake_script)()
-local function NGNCSCL_fake_script() -- OutlastHubNormalPremium_2.TextLabel_8.LocalScript 
+coroutine.wrap(RGRM_fake_script)()
+local function TNWNMH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_8.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_8)
 
 	local Players = game:GetService("Players")
@@ -5654,8 +5654,8 @@ local function NGNCSCL_fake_script() -- OutlastHubNormalPremium_2.TextLabel_8.Lo
 		end)
 	end)
 end
-coroutine.wrap(NGNCSCL_fake_script)()
-local function WHSY_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_3.mainScript 
+coroutine.wrap(TNWNMH_fake_script)()
+local function ETHDG_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_3.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_3)
 
 	local Players = game:GetService("Players")
@@ -5932,8 +5932,8 @@ local function WHSY_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_3.ma
 		end)
 	end
 end
-coroutine.wrap(WHSY_fake_script)()
-local function FKGCXPD_fake_script() -- OutlastHubNormalPremium_2.AntiKnockDown.LocalScript 
+coroutine.wrap(ETHDG_fake_script)()
+local function DLDDT_fake_script() -- OutlastHubNormalPremium_2.AntiKnockDown.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiKnockDown)
 
 	local Players = game:GetService("Players")
@@ -5971,8 +5971,8 @@ local function FKGCXPD_fake_script() -- OutlastHubNormalPremium_2.AntiKnockDown.
 	
 	
 end
-coroutine.wrap(FKGCXPD_fake_script)()
-local function CZOD_fake_script() -- OutlastHubNormalPremium_2.Headless.LocalScript 
+coroutine.wrap(DLDDT_fake_script)()
+local function EFOJ_fake_script() -- OutlastHubNormalPremium_2.Headless.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Headless)
 
 	local Players = game:GetService("Players")
@@ -6063,8 +6063,8 @@ local function CZOD_fake_script() -- OutlastHubNormalPremium_2.Headless.LocalScr
 	-- Run once on start
 	updateHeadTransparency()
 end
-coroutine.wrap(CZOD_fake_script)()
-local function AVZA_fake_script() -- OutlastHubNormalPremium_2.NotifyWhenaAdminjoin.LocalScript 
+coroutine.wrap(EFOJ_fake_script)()
+local function LRWRW_fake_script() -- OutlastHubNormalPremium_2.NotifyWhenaAdminjoin.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.NotifyWhenaAdminjoin)
 
 	local Players = game:GetService("Players")
@@ -6128,8 +6128,8 @@ local function AVZA_fake_script() -- OutlastHubNormalPremium_2.NotifyWhenaAdminj
 		end)
 	end
 end
-coroutine.wrap(AVZA_fake_script)()
-local function UQCRY_fake_script() -- OutlastHubNormalPremium_2.AntiStunWeaveOnHit.LocalScript 
+coroutine.wrap(LRWRW_fake_script)()
+local function EVKKU_fake_script() -- OutlastHubNormalPremium_2.AntiStunWeaveOnHit.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiStunWeaveOnHit)
 
 	local Players = game:GetService("Players")
@@ -6179,8 +6179,8 @@ local function UQCRY_fake_script() -- OutlastHubNormalPremium_2.AntiStunWeaveOnH
 		
 	end
 end
-coroutine.wrap(UQCRY_fake_script)()
-local function LGRRE_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_4.mainScript 
+coroutine.wrap(EVKKU_fake_script)()
+local function YZOAHX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_4.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_4)
 
 	local Players = game:GetService("Players")
@@ -6380,8 +6380,8 @@ local function LGRRE_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_4.m
 		end)
 	end
 end
-coroutine.wrap(LGRRE_fake_script)()
-local function ZHGUVQR_fake_script() -- OutlastHubNormalPremium_2.TextLabel_12.LocalScript 
+coroutine.wrap(YZOAHX_fake_script)()
+local function LWELYUH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_12.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_12)
 
 	local players = game:GetService("Players")
@@ -6476,8 +6476,8 @@ local function ZHGUVQR_fake_script() -- OutlastHubNormalPremium_2.TextLabel_12.L
 		end
 	end)
 end
-coroutine.wrap(ZHGUVQR_fake_script)()
-local function EAGDVXZ_fake_script() -- OutlastHubNormalPremium_2.UnlockCursor.LocalScript 
+coroutine.wrap(LWELYUH_fake_script)()
+local function GDEMW_fake_script() -- OutlastHubNormalPremium_2.UnlockCursor.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.UnlockCursor)
 
 	local UserInputService = game:GetService("UserInputService")
@@ -6517,8 +6517,8 @@ local function EAGDVXZ_fake_script() -- OutlastHubNormalPremium_2.UnlockCursor.L
 		end
 	end)
 end
-coroutine.wrap(EAGDVXZ_fake_script)()
-local function ZWOUOT_fake_script() -- OutlastHubNormalPremium_2.RainbowWeaveColor.LocalScript 
+coroutine.wrap(GDEMW_fake_script)()
+local function GQOVAG_fake_script() -- OutlastHubNormalPremium_2.RainbowWeaveColor.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.RainbowWeaveColor)
 
 	local RunService = game:GetService("RunService")
@@ -6695,8 +6695,8 @@ local function ZWOUOT_fake_script() -- OutlastHubNormalPremium_2.RainbowWeaveCol
 		end)
 	end
 end
-coroutine.wrap(ZWOUOT_fake_script)()
-local function MTRLDJS_fake_script() -- OutlastHubNormalPremium_2.Tab1Button.LocalScript 
+coroutine.wrap(GQOVAG_fake_script)()
+local function EZLS_fake_script() -- OutlastHubNormalPremium_2.Tab1Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab1Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -6717,8 +6717,8 @@ local function MTRLDJS_fake_script() -- OutlastHubNormalPremium_2.Tab1Button.Loc
 		wait(0.1)
 	end)
 end
-coroutine.wrap(MTRLDJS_fake_script)()
-local function ATRTODE_fake_script() -- OutlastHubNormalPremium_2.Tab2Button.LocalScript 
+coroutine.wrap(EZLS_fake_script)()
+local function JGWXD_fake_script() -- OutlastHubNormalPremium_2.Tab2Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab2Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -6739,8 +6739,8 @@ local function ATRTODE_fake_script() -- OutlastHubNormalPremium_2.Tab2Button.Loc
 		wait(0.1)
 	end)
 end
-coroutine.wrap(ATRTODE_fake_script)()
-local function QSVXL_fake_script() -- OutlastHubNormalPremium_2.Tab7Button.LocalScript 
+coroutine.wrap(JGWXD_fake_script)()
+local function JSEV_fake_script() -- OutlastHubNormalPremium_2.Tab7Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab7Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -6761,8 +6761,8 @@ local function QSVXL_fake_script() -- OutlastHubNormalPremium_2.Tab7Button.Local
 		wait(0.1)
 	end)
 end
-coroutine.wrap(QSVXL_fake_script)()
-local function FCFVRRB_fake_script() -- OutlastHubNormalPremium_2.AntiStun.LocalScript 
+coroutine.wrap(JSEV_fake_script)()
+local function CMUVW_fake_script() -- OutlastHubNormalPremium_2.AntiStun.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiStun)
 
 	local Players = game:GetService("Players")
@@ -6798,8 +6798,8 @@ local function FCFVRRB_fake_script() -- OutlastHubNormalPremium_2.AntiStun.Local
 		end
 	end)
 end
-coroutine.wrap(FCFVRRB_fake_script)()
-local function NCYW_fake_script() -- OutlastHubNormalPremium_2.MakeEveryoneSprint.LocalScript 
+coroutine.wrap(CMUVW_fake_script)()
+local function MECRCW_fake_script() -- OutlastHubNormalPremium_2.MakeEveryoneSprint.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MakeEveryoneSprint)
 
 	local Players = game:GetService("Players")
@@ -6887,8 +6887,8 @@ local function NCYW_fake_script() -- OutlastHubNormalPremium_2.MakeEveryoneSprin
 		end
 	end)
 end
-coroutine.wrap(NCYW_fake_script)()
-local function EKTK_fake_script() -- OutlastHubNormalPremium_2.AutoBuy.LocalScript 
+coroutine.wrap(MECRCW_fake_script)()
+local function XZLHC_fake_script() -- OutlastHubNormalPremium_2.AutoBuy.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoBuy)
 
 	local Players = game:GetService("Players")
@@ -7059,8 +7059,8 @@ local function EKTK_fake_script() -- OutlastHubNormalPremium_2.AutoBuy.LocalScri
 		end
 	end)
 end
-coroutine.wrap(EKTK_fake_script)()
-local function ESES_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_5.mainScript 
+coroutine.wrap(XZLHC_fake_script)()
+local function MXEZUYI_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_5.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_5)
 
 	local Players = game:GetService("Players")
@@ -7216,8 +7216,8 @@ local function ESES_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_5.ma
 	-- Run hooking routine asynchronously so it doesn't freeze UI setup
 	task.spawn(startGlobalHooking)
 end
-coroutine.wrap(ESES_fake_script)()
-local function VRITE_fake_script() -- OutlastHubNormalPremium_2.MouseClickTapPlayertoFling.LocalScript 
+coroutine.wrap(MXEZUYI_fake_script)()
+local function SQZZOP_fake_script() -- OutlastHubNormalPremium_2.MouseClickTapPlayertoFling.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MouseClickTapPlayertoFling)
 
 	local Players = game:GetService("Players")
@@ -7638,8 +7638,8 @@ local function VRITE_fake_script() -- OutlastHubNormalPremium_2.MouseClickTapPla
 		handleCharacterParenting(char)
 	end)
 end
-coroutine.wrap(VRITE_fake_script)()
-local function GULHC_fake_script() -- OutlastHubNormalPremium_2.Camlock.LocalScript 
+coroutine.wrap(SQZZOP_fake_script)()
+local function HFTUOY_fake_script() -- OutlastHubNormalPremium_2.Camlock.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Camlock)
 
 	local Players = game:GetService("Players")
@@ -7752,8 +7752,8 @@ local function GULHC_fake_script() -- OutlastHubNormalPremium_2.Camlock.LocalScr
 		end
 	end)
 end
-coroutine.wrap(GULHC_fake_script)()
-local function PIFVKAO_fake_script() -- OutlastHubNormalPremium_2.TextLabel_16.LocalScript 
+coroutine.wrap(HFTUOY_fake_script)()
+local function NPQMPEU_fake_script() -- OutlastHubNormalPremium_2.TextLabel_16.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_16)
 
 	local Players = game:GetService("Players")
@@ -7783,8 +7783,8 @@ local function PIFVKAO_fake_script() -- OutlastHubNormalPremium_2.TextLabel_16.L
 		end
 	end)
 end
-coroutine.wrap(PIFVKAO_fake_script)()
-local function DVNTKNO_fake_script() -- OutlastHubNormalPremium_2.TextLabel_17.LocalScript 
+coroutine.wrap(NPQMPEU_fake_script)()
+local function CSGQAHI_fake_script() -- OutlastHubNormalPremium_2.TextLabel_17.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_17)
 
 	local Players = game:GetService("Players")
@@ -7903,8 +7903,8 @@ local function DVNTKNO_fake_script() -- OutlastHubNormalPremium_2.TextLabel_17.L
 		end
 	end)
 end
-coroutine.wrap(DVNTKNO_fake_script)()
-local function AQEVWYH_fake_script() -- OutlastHubNormalPremium_2.MakeEveryonePickThemselvesUp.LocalScript 
+coroutine.wrap(CSGQAHI_fake_script)()
+local function UEKKQYD_fake_script() -- OutlastHubNormalPremium_2.MakeEveryonePickThemselvesUp.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MakeEveryonePickThemselvesUp)
 
 	local Players = game:GetService("Players")
@@ -8161,8 +8161,8 @@ local function AQEVWYH_fake_script() -- OutlastHubNormalPremium_2.MakeEveryonePi
 		end
 	end)
 end
-coroutine.wrap(AQEVWYH_fake_script)()
-local function VXWPIDY_fake_script() -- OutlastHubNormalPremium_2.AntiGlitch.LocalScript 
+coroutine.wrap(UEKKQYD_fake_script)()
+local function MSHBIT_fake_script() -- OutlastHubNormalPremium_2.AntiGlitch.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AntiGlitch)
 
 	local Players = game:GetService("Players")
@@ -8343,8 +8343,8 @@ local function VXWPIDY_fake_script() -- OutlastHubNormalPremium_2.AntiGlitch.Loc
 		end)
 	end
 end
-coroutine.wrap(VXWPIDY_fake_script)()
-local function TWOLPC_fake_script() -- OutlastHubNormalPremium_2.ForceEmote.LocalScript 
+coroutine.wrap(MSHBIT_fake_script)()
+local function SERJH_fake_script() -- OutlastHubNormalPremium_2.ForceEmote.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.ForceEmote)
 
 	local Players = game:GetService("Players")
@@ -8410,8 +8410,8 @@ local function TWOLPC_fake_script() -- OutlastHubNormalPremium_2.ForceEmote.Loca
 		end
 	end)
 end
-coroutine.wrap(TWOLPC_fake_script)()
-local function LGWDSIA_fake_script() -- OutlastHubNormalPremium_2.TextLabel_19.LocalScript 
+coroutine.wrap(SERJH_fake_script)()
+local function HABWFL_fake_script() -- OutlastHubNormalPremium_2.TextLabel_19.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_19)
 
 	local Players = game:GetService("Players")
@@ -8476,8 +8476,8 @@ local function LGWDSIA_fake_script() -- OutlastHubNormalPremium_2.TextLabel_19.L
 		end
 	end)
 end
-coroutine.wrap(LGWDSIA_fake_script)()
-local function EHPE_fake_script() -- OutlastHubNormalPremium_2.LegitAutoConnect.LocalScript 
+coroutine.wrap(HABWFL_fake_script)()
+local function DXUP_fake_script() -- OutlastHubNormalPremium_2.LegitAutoConnect.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LegitAutoConnect)
 
 	local Players = game:GetService("Players")
@@ -8658,8 +8658,8 @@ local function EHPE_fake_script() -- OutlastHubNormalPremium_2.LegitAutoConnect.
 	-- Initialize class at startup
 	updateCurrentClass()
 end
-coroutine.wrap(EHPE_fake_script)()
-local function JUAUXCO_fake_script() -- OutlastHubNormalPremium_2.FakeAnimationsAttack.LocalScript 
+coroutine.wrap(DXUP_fake_script)()
+local function LKVXMT_fake_script() -- OutlastHubNormalPremium_2.FakeAnimationsAttack.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.FakeAnimationsAttack)
 
 	local Players = game:GetService("Players")
@@ -9391,8 +9391,8 @@ local function JUAUXCO_fake_script() -- OutlastHubNormalPremium_2.FakeAnimations
 	
 	updateCurrentClass()
 end
-coroutine.wrap(JUAUXCO_fake_script)()
-local function FSTZFUJ_fake_script() -- OutlastHubNormalPremium_2.OMNI.LocalScript 
+coroutine.wrap(LKVXMT_fake_script)()
+local function WSFL_fake_script() -- OutlastHubNormalPremium_2.OMNI.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.OMNI)
 
 	local Players = game:GetService("Players")
@@ -9513,8 +9513,8 @@ local function FSTZFUJ_fake_script() -- OutlastHubNormalPremium_2.OMNI.LocalScri
 		end
 	end)
 end
-coroutine.wrap(FSTZFUJ_fake_script)()
-local function IAPDYHX_fake_script() -- OutlastHubNormalPremium_2.LoopSlam.LocalScript 
+coroutine.wrap(WSFL_fake_script)()
+local function PXYOGJW_fake_script() -- OutlastHubNormalPremium_2.LoopSlam.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LoopSlam)
 
 	local Players = game:GetService("Players")
@@ -9786,8 +9786,8 @@ local function IAPDYHX_fake_script() -- OutlastHubNormalPremium_2.LoopSlam.Local
 		monitorOccupied(char)
 	end)
 end
-coroutine.wrap(IAPDYHX_fake_script)()
-local function LXSCZSP_fake_script() -- OutlastHubNormalPremium_2.Tab3Button.LocalScript 
+coroutine.wrap(PXYOGJW_fake_script)()
+local function YRFRN_fake_script() -- OutlastHubNormalPremium_2.Tab3Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab3Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -9809,8 +9809,8 @@ local function LXSCZSP_fake_script() -- OutlastHubNormalPremium_2.Tab3Button.Loc
 		wait(0.1)
 	end)
 end
-coroutine.wrap(LXSCZSP_fake_script)()
-local function NGBYK_fake_script() -- OutlastHubNormalPremium_2.TargetHit.LocalScript 
+coroutine.wrap(YRFRN_fake_script)()
+local function JSNIDJ_fake_script() -- OutlastHubNormalPremium_2.TargetHit.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TargetHit)
 
 	local Players = game:GetService("Players")
@@ -10332,8 +10332,8 @@ local function NGBYK_fake_script() -- OutlastHubNormalPremium_2.TargetHit.LocalS
 		end
 	end)
 end
-coroutine.wrap(NGBYK_fake_script)()
-local function UTSMUIN_fake_script() -- OutlastHubNormalPremium_2.AutoFarm.LocalScript 
+coroutine.wrap(JSNIDJ_fake_script)()
+local function OLYHYI_fake_script() -- OutlastHubNormalPremium_2.AutoFarm.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarm)
 
 	local Players = game:GetService("Players")
@@ -10451,8 +10451,8 @@ local function UTSMUIN_fake_script() -- OutlastHubNormalPremium_2.AutoFarm.Local
 		end)
 	end
 end
-coroutine.wrap(UTSMUIN_fake_script)()
-local function UXBBTH_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_6.mainScript 
+coroutine.wrap(OLYHYI_fake_script)()
+local function IXDSOD_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_6.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_6)
 
 	-- Services
@@ -10769,8 +10769,8 @@ local function UXBBTH_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_6.
 	onCharacterAdded(player.Character or player.CharacterAdded:Wait())
 	player.CharacterAdded:Connect(onCharacterAdded)
 end
-coroutine.wrap(UXBBTH_fake_script)()
-local function JXOHWO_fake_script() -- OutlastHubNormalPremium_2.TextLabel_26.LocalScript 
+coroutine.wrap(IXDSOD_fake_script)()
+local function NMJZ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_26.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_26)
 
 	--[[local playersService = game:GetService("Players")
@@ -11136,8 +11136,8 @@ local function JXOHWO_fake_script() -- OutlastHubNormalPremium_2.TextLabel_26.Lo
 		end)
 	end
 end
-coroutine.wrap(JXOHWO_fake_script)()
-local function OFLJMVK_fake_script() -- OutlastHubNormalPremium_2.TextLabel_27.LocalScript 
+coroutine.wrap(NMJZ_fake_script)()
+local function MMIBQCP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_27.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_27)
 
 	local Players = game:GetService("Players")
@@ -11223,8 +11223,8 @@ local function OFLJMVK_fake_script() -- OutlastHubNormalPremium_2.TextLabel_27.L
 	button.MouseButton1Click:Connect(toggleButton)
 	button.TouchTap:Connect(toggleButton)
 end
-coroutine.wrap(OFLJMVK_fake_script)()
-local function WSTP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_28.LocalScript 
+coroutine.wrap(MMIBQCP_fake_script)()
+local function AOWFXRP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_28.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_28)
 
 	local parentRoot = script.Parent
@@ -11276,8 +11276,8 @@ local function WSTP_fake_script() -- OutlastHubNormalPremium_2.TextLabel_28.Loca
 		end)
 	end
 end
-coroutine.wrap(WSTP_fake_script)()
-local function NGKTIWY_fake_script() -- OutlastHubNormalPremium_2.AutoFarmKills.mainScript 
+coroutine.wrap(AOWFXRP_fake_script)()
+local function ZHIUVB_fake_script() -- OutlastHubNormalPremium_2.AutoFarmKills.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarmKills)
 
 	local Players = game:GetService("Players")
@@ -11794,8 +11794,8 @@ local function NGKTIWY_fake_script() -- OutlastHubNormalPremium_2.AutoFarmKills.
 		end
 	end)
 end
-coroutine.wrap(NGKTIWY_fake_script)()
-local function NBVNLDQ_fake_script() -- OutlastHubNormalPremium_2.TargetSlam.LocalScript 
+coroutine.wrap(ZHIUVB_fake_script)()
+local function XECYPMR_fake_script() -- OutlastHubNormalPremium_2.TargetSlam.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TargetSlam)
 
 	local Players = game:GetService("Players")
@@ -12029,8 +12029,8 @@ local function NBVNLDQ_fake_script() -- OutlastHubNormalPremium_2.TargetSlam.Loc
 		end
 	end)
 end
-coroutine.wrap(NBVNLDQ_fake_script)()
-local function RLHTE_fake_script() -- OutlastHubNormalPremium_2.TextLabel_30.LocalScript 
+coroutine.wrap(XECYPMR_fake_script)()
+local function OIDRTQX_fake_script() -- OutlastHubNormalPremium_2.TextLabel_30.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_30)
 
 	local parentRoot = script.Parent
@@ -12055,8 +12055,8 @@ local function RLHTE_fake_script() -- OutlastHubNormalPremium_2.TextLabel_30.Loc
 		end)
 	end
 end
-coroutine.wrap(RLHTE_fake_script)()
-local function BRDTW_fake_script() -- OutlastHubNormalPremium_2.AutoFarmBoss.mainScript 
+coroutine.wrap(OIDRTQX_fake_script)()
+local function QACP_fake_script() -- OutlastHubNormalPremium_2.AutoFarmBoss.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarmBoss)
 
 	local Players = game:GetService("Players")
@@ -12165,8 +12165,8 @@ local function BRDTW_fake_script() -- OutlastHubNormalPremium_2.AutoFarmBoss.mai
 		end
 	end)
 end
-coroutine.wrap(BRDTW_fake_script)()
-local function UNPQSTD_fake_script() -- OutlastHubNormalPremium_2.AutoFarmHeavys.mainScript 
+coroutine.wrap(QACP_fake_script)()
+local function ZRHBTHU_fake_script() -- OutlastHubNormalPremium_2.AutoFarmHeavys.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoFarmHeavys)
 
 	local Players = game:GetService("Players")
@@ -12322,8 +12322,8 @@ local function UNPQSTD_fake_script() -- OutlastHubNormalPremium_2.AutoFarmHeavys
 	end
 	player.CharacterAdded:Connect(onCharacterAdded)
 end
-coroutine.wrap(UNPQSTD_fake_script)()
-local function BDCG_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_7.mainScript 
+coroutine.wrap(ZRHBTHU_fake_script)()
+local function FRTTD_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_7.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_7)
 
 	local slider = script.Parent
@@ -12440,8 +12440,8 @@ local function BDCG_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_7.ma
 		end)
 	end
 end
-coroutine.wrap(BDCG_fake_script)()
-local function JYIB_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_8.mainScript 
+coroutine.wrap(FRTTD_fake_script)()
+local function WLNX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_8.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_8)
 
 	local Players = game:GetService("Players")
@@ -12659,8 +12659,8 @@ local function JYIB_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_8.ma
 		end)
 	end
 end
-coroutine.wrap(JYIB_fake_script)()
-local function AJNJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_37.LocalScript 
+coroutine.wrap(WLNX_fake_script)()
+local function TSCXNFG_fake_script() -- OutlastHubNormalPremium_2.TextLabel_37.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_37)
 
 	local Players = game:GetService("Players")
@@ -12716,8 +12716,8 @@ local function AJNJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_37.Loca
 		button.BackgroundColor3 = Toggle and onColor or offColor
 	end)
 end
-coroutine.wrap(AJNJ_fake_script)()
-local function INRX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_9.mainScript 
+coroutine.wrap(TSCXNFG_fake_script)()
+local function RIRNJ_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_9.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_9)
 
 	local Players = game:GetService("Players")
@@ -12932,8 +12932,8 @@ local function INRX_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_9.ma
 		end)
 	end
 end
-coroutine.wrap(INRX_fake_script)()
-local function WWLLENZ_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_10.mainScript 
+coroutine.wrap(RIRNJ_fake_script)()
+local function PEGNLGW_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_10.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_10)
 
 	local Players = game:GetService("Players")
@@ -13214,8 +13214,8 @@ local function WWLLENZ_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_1
 	-- Initialize slider visually to default size WITHOUT changing player hitboxes
 	updateSlider((currentSize - MIN_SIZE) / (MAX_SIZE - MIN_SIZE), true)
 end
-coroutine.wrap(WWLLENZ_fake_script)()
-local function OKQXRR_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScript 
+coroutine.wrap(PEGNLGW_fake_script)()
+local function UFAX_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.AutoHit)
 
 	local Players = game:GetService("Players")
@@ -13241,10 +13241,12 @@ local function OKQXRR_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalSc
 		button.BackgroundColor3 = offColor
 	end
 	
-	local minDelay = 0.01
+	local minDelay = 0.24
 	local maxDelay = 0.5
-	local attackInterval = 0.1
+	local attackInterval = 0.24
 	local scanInterval = 0.1
+	local hitsPerCycle = 1
+	local doubleStrikeGap = 0
 	local requiredToolName = "Fight"
 	local hitPartsList = { "Head", "UpperTorso" }
 	local r15FallbackParts = {
@@ -13589,7 +13591,6 @@ local function OKQXRR_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalSc
 		return (tRefPart.Position - myRefPart.Position).Magnitude <= TargetR
 	end
 	
-	-- Selects a single closest valid target inside TargetR instead of pooling/randomizing multiple targets.
 	local function getSingleTarget(myRefPart: BasePart?): Player?
 		if not myRefPart then return nil end
 	
@@ -13630,19 +13631,23 @@ local function OKQXRR_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalSc
 		return fallbackPart
 	end
 	
-	local function performAttack(target, myRefPart: BasePart)
-		if not isFightToolEquipped() or isRagdolled() then return end
-		if not isTargetInRange(target, myRefPart) then return end
-	
-		local swingRemote, hitReportRemote = getCombatRemotes()
-		if not swingRemote or not hitReportRemote then return end
+	local function executeSingleStrike(target, swingRemote: RemoteEvent, hitReportRemote: RemoteEvent): boolean
+		local liveChar = getLiveCharacterAndHumanoid()
+		local myRefPart = getReferencePart(liveChar)
+		if not myRefPart or not isFightToolEquipped() or isRagdolled() then
+			return false
+		end
+		if not isTargetInRange(target, myRefPart) then
+			return false
+		end
 	
 		local tChar = target.Character
 		local tRefPart = getReferencePart(tChar)
-		if not tRefPart then return end
+		if not tChar or not tRefPart then
+			return false
+		end
 	
 		local hitPart = getNextHitPart(tChar, tRefPart)
-	
 		local currentId = attackId
 		attackId += 1
 	
@@ -13650,14 +13655,34 @@ local function OKQXRR_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalSc
 		currentHand = (currentHand == "RightHand") and "LeftHand" or "RightHand"
 	
 		playNextClassAnimation()
-	
 		swingRemote:FireServer(currentId, "Attack", handToUse)
 	
-		local liveChar = getLiveCharacterAndHumanoid()
-		local updatedMyRef = getReferencePart(liveChar)
-		if not isFightToolEquipped() or isRagdolled() or not isTargetInRange(target, updatedMyRef) then return end
+		local updatedChar = getLiveCharacterAndHumanoid()
+		local updatedMyRef = getReferencePart(updatedChar)
+		if not updatedMyRef or not isFightToolEquipped() or isRagdolled() or not isTargetInRange(target, updatedMyRef) then
+			return false
+		end
 	
 		hitReportRemote:FireServer(currentId, hitPart, hitPart.Position)
+		return true
+	end
+	
+	local function performAttack(target, myRefPart: BasePart)
+		if not isFightToolEquipped() or isRagdolled() then return end
+		if not isTargetInRange(target, myRefPart) then return end
+	
+		local swingRemote, hitReportRemote = getCombatRemotes()
+		if not swingRemote or not hitReportRemote then return end
+	
+		for strike = 1, math.max(1, hitsPerCycle) do
+			if not Toggle then break end
+			local ok = executeSingleStrike(target, swingRemote, hitReportRemote)
+			if not ok then break end
+	
+			if strike < hitsPerCycle and doubleStrikeGap > 0 then
+				task.wait(doubleStrikeGap)
+			end
+		end
 	end
 	
 	local function startAttackLoop()
@@ -13764,8 +13789,8 @@ local function OKQXRR_fake_script() -- OutlastHubNormalPremium_2.AutoHit.LocalSc
 	updateRangeFromBox()
 	updateDelayFromBox()
 end
-coroutine.wrap(OKQXRR_fake_script)()
-local function VHUMD_fake_script() -- OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.LocalScript 
+coroutine.wrap(UFAX_fake_script)()
+local function EBKBQPU_fake_script() -- OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.MouseClickTouchPlayertoKill)
 
 	local Players = game:GetService("Players")
@@ -14166,8 +14191,8 @@ local function VHUMD_fake_script() -- OutlastHubNormalPremium_2.MouseClickTouchP
 		animStep = 1
 	end)
 end
-coroutine.wrap(VHUMD_fake_script)()
-local function ZCNPH_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_11.mainScript 
+coroutine.wrap(EBKBQPU_fake_script)()
+local function DTKB_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_11.mainScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.bSliderFrame_11)
 
 	local Players = game:GetService("Players")
@@ -14326,8 +14351,8 @@ local function ZCNPH_fake_script() -- OutlastHubNormalPremium_2.bSliderFrame_11.
 		end)
 	end
 end
-coroutine.wrap(ZCNPH_fake_script)()
-local function KTJIX_fake_script() -- OutlastHubNormalPremium_2.Tab4Button.LocalScript 
+coroutine.wrap(DTKB_fake_script)()
+local function RETZM_fake_script() -- OutlastHubNormalPremium_2.Tab4Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab4Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -14348,8 +14373,8 @@ local function KTJIX_fake_script() -- OutlastHubNormalPremium_2.Tab4Button.Local
 		wait(0.1)
 	end)
 end
-coroutine.wrap(KTJIX_fake_script)()
-local function BFXWALS_fake_script() -- OutlastHubNormalPremium_2.TextLabel_43.LocalScript 
+coroutine.wrap(RETZM_fake_script)()
+local function FPQH_fake_script() -- OutlastHubNormalPremium_2.TextLabel_43.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_43)
 
 	local Toggle = false
@@ -14371,8 +14396,8 @@ local function BFXWALS_fake_script() -- OutlastHubNormalPremium_2.TextLabel_43.L
 	
 	button.MouseButton1Click:Connect(toggleAntiVoid)
 end
-coroutine.wrap(BFXWALS_fake_script)()
-local function FPACETA_fake_script() -- OutlastHubNormalPremium_2.TextLabel_44.LocalScript 
+coroutine.wrap(FPQH_fake_script)()
+local function NJRIJ_fake_script() -- OutlastHubNormalPremium_2.TextLabel_44.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_44)
 
 	local Toggle = false
@@ -14403,8 +14428,8 @@ local function FPACETA_fake_script() -- OutlastHubNormalPremium_2.TextLabel_44.L
 	button.MouseButton1Click:Connect(toggleAntiAFK)
 	
 end
-coroutine.wrap(FPACETA_fake_script)()
-local function JCKM_fake_script() -- OutlastHubNormalPremium_2.Rejoin.LocalScript 
+coroutine.wrap(NJRIJ_fake_script)()
+local function ZHNDXQL_fake_script() -- OutlastHubNormalPremium_2.Rejoin.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Rejoin)
 
 	local button = script.Parent
@@ -14435,8 +14460,8 @@ local function JCKM_fake_script() -- OutlastHubNormalPremium_2.Rejoin.LocalScrip
 	end)
 	
 end
-coroutine.wrap(JCKM_fake_script)()
-local function NPQCIW_fake_script() -- OutlastHubNormalPremium_2.TextLabel_45.LocalScript 
+coroutine.wrap(ZHNDXQL_fake_script)()
+local function QTPZS_fake_script() -- OutlastHubNormalPremium_2.TextLabel_45.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_45)
 
 	local Toggle = false
@@ -14483,8 +14508,8 @@ local function NPQCIW_fake_script() -- OutlastHubNormalPremium_2.TextLabel_45.Lo
 	
 	button.MouseButton1Click:Connect(h)
 end
-coroutine.wrap(NPQCIW_fake_script)()
-local function OULNGC_fake_script() -- OutlastHubNormalPremium_2.TextLabel_46.LocalScript 
+coroutine.wrap(QTPZS_fake_script)()
+local function BWON_fake_script() -- OutlastHubNormalPremium_2.TextLabel_46.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_46)
 
 	--[[local Toggle = false
@@ -14644,8 +14669,8 @@ local function OULNGC_fake_script() -- OutlastHubNormalPremium_2.TextLabel_46.Lo
 	
 	button.MouseButton1Click:Connect(h)
 end
-coroutine.wrap(OULNGC_fake_script)()
-local function ESWV_fake_script() -- OutlastHubNormalPremium_2.TeleportToAll.LocalScript 
+coroutine.wrap(BWON_fake_script)()
+local function XGRCECX_fake_script() -- OutlastHubNormalPremium_2.TeleportToAll.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TeleportToAll)
 
 	local plrs = game:GetService("Players")
@@ -14774,8 +14799,8 @@ local function ESWV_fake_script() -- OutlastHubNormalPremium_2.TeleportToAll.Loc
 		end
 	end)
 end
-coroutine.wrap(ESWV_fake_script)()
-local function BHJOV_fake_script() -- OutlastHubNormalPremium_2.TextLabel_48.LocalScript 
+coroutine.wrap(XGRCECX_fake_script)()
+local function PDAVHQM_fake_script() -- OutlastHubNormalPremium_2.TextLabel_48.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.TextLabel_48)
 
 	local Players = game:GetService("Players")
@@ -14807,8 +14832,8 @@ local function BHJOV_fake_script() -- OutlastHubNormalPremium_2.TextLabel_48.Loc
 	
 	button.MouseButton1Click:Connect(h)
 end
-coroutine.wrap(BHJOV_fake_script)()
-local function SQOEGFJ_fake_script() -- OutlastHubNormalPremium_2.LunchRoom.LocalScript 
+coroutine.wrap(PDAVHQM_fake_script)()
+local function RETB_fake_script() -- OutlastHubNormalPremium_2.LunchRoom.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LunchRoom)
 
 	local Players = game:GetService("Players")
@@ -14837,8 +14862,8 @@ local function SQOEGFJ_fake_script() -- OutlastHubNormalPremium_2.LunchRoom.Loca
 		end
 	end)
 end
-coroutine.wrap(SQOEGFJ_fake_script)()
-local function JVDXQ_fake_script() -- OutlastHubNormalPremium_2.BasketBallCourt.LocalScript 
+coroutine.wrap(RETB_fake_script)()
+local function MAXVVRM_fake_script() -- OutlastHubNormalPremium_2.BasketBallCourt.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.BasketBallCourt)
 
 	
@@ -14874,8 +14899,8 @@ local function JVDXQ_fake_script() -- OutlastHubNormalPremium_2.BasketBallCourt.
 	
 	
 end
-coroutine.wrap(JVDXQ_fake_script)()
-local function CEVM_fake_script() -- OutlastHubNormalPremium_2.Outside.LocalScript 
+coroutine.wrap(MAXVVRM_fake_script)()
+local function LGNMMLN_fake_script() -- OutlastHubNormalPremium_2.Outside.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Outside)
 
 	
@@ -14908,8 +14933,8 @@ local function CEVM_fake_script() -- OutlastHubNormalPremium_2.Outside.LocalScri
 	
 	
 end
-coroutine.wrap(CEVM_fake_script)()
-local function ZWTY_fake_script() -- OutlastHubNormalPremium_2.LeaderboardArea.LocalScript 
+coroutine.wrap(LGNMMLN_fake_script)()
+local function XDNJFFW_fake_script() -- OutlastHubNormalPremium_2.LeaderboardArea.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.LeaderboardArea)
 
 	
@@ -14945,8 +14970,8 @@ local function ZWTY_fake_script() -- OutlastHubNormalPremium_2.LeaderboardArea.L
 	
 	
 end
-coroutine.wrap(ZWTY_fake_script)()
-local function QJDXW_fake_script() -- OutlastHubNormalPremium_2.BathroomArea.LocalScript 
+coroutine.wrap(XDNJFFW_fake_script)()
+local function LSIEXVY_fake_script() -- OutlastHubNormalPremium_2.BathroomArea.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.BathroomArea)
 
 	
@@ -14982,8 +15007,8 @@ local function QJDXW_fake_script() -- OutlastHubNormalPremium_2.BathroomArea.Loc
 	
 	
 end
-coroutine.wrap(QJDXW_fake_script)()
-local function EAZGMSU_fake_script() -- OutlastHubNormalPremium_2.Tab6Button.LocalScript 
+coroutine.wrap(LSIEXVY_fake_script)()
+local function SMJT_fake_script() -- OutlastHubNormalPremium_2.Tab6Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab6Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -15004,8 +15029,8 @@ local function EAZGMSU_fake_script() -- OutlastHubNormalPremium_2.Tab6Button.Loc
 		wait(0.1)
 	end)
 end
-coroutine.wrap(EAZGMSU_fake_script)()
-local function SBPO_fake_script() -- OutlastHubNormalPremium_2.Tab5Button.LocalScript 
+coroutine.wrap(SMJT_fake_script)()
+local function ICBQ_fake_script() -- OutlastHubNormalPremium_2.Tab5Button.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.Tab5Button)
 
 	script.Parent.MouseButton1Click:connect(function()
@@ -15026,8 +15051,8 @@ local function SBPO_fake_script() -- OutlastHubNormalPremium_2.Tab5Button.LocalS
 		wait(0.1)
 	end)
 end
-coroutine.wrap(SBPO_fake_script)()
-local function WXTSKVT_fake_script() -- OutlastHubNormalPremium_2.idk.LocalScript 
+coroutine.wrap(ICBQ_fake_script)()
+local function IBDBMGI_fake_script() -- OutlastHubNormalPremium_2.idk.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk)
 
 	
@@ -15126,8 +15151,8 @@ local function WXTSKVT_fake_script() -- OutlastHubNormalPremium_2.idk.LocalScrip
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(WXTSKVT_fake_script)()
-local function NMWQAE_fake_script() -- OutlastHubNormalPremium_2.idk_2.LocalScript 
+coroutine.wrap(IBDBMGI_fake_script)()
+local function BOENQQK_fake_script() -- OutlastHubNormalPremium_2.idk_2.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_2)
 
 	
@@ -15228,8 +15253,8 @@ local function NMWQAE_fake_script() -- OutlastHubNormalPremium_2.idk_2.LocalScri
 	end
 	
 end
-coroutine.wrap(NMWQAE_fake_script)()
-local function SZHPXV_fake_script() -- OutlastHubNormalPremium_2.idk_3.LocalScript 
+coroutine.wrap(BOENQQK_fake_script)()
+local function GHNEZIZ_fake_script() -- OutlastHubNormalPremium_2.idk_3.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_3)
 
 	local Players = game:GetService("Players")
@@ -15327,8 +15352,8 @@ local function SZHPXV_fake_script() -- OutlastHubNormalPremium_2.idk_3.LocalScri
 	end
 	
 end
-coroutine.wrap(SZHPXV_fake_script)()
-local function TBUAG_fake_script() -- OutlastHubNormalPremium_2.idk_4.LocalScript 
+coroutine.wrap(GHNEZIZ_fake_script)()
+local function AMNUKCN_fake_script() -- OutlastHubNormalPremium_2.idk_4.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_4)
 
 	local Players = game:GetService("Players")
@@ -15425,8 +15450,8 @@ local function TBUAG_fake_script() -- OutlastHubNormalPremium_2.idk_4.LocalScrip
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(TBUAG_fake_script)()
-local function MGHMSW_fake_script() -- OutlastHubNormalPremium_2.idk_5.LocalScript 
+coroutine.wrap(AMNUKCN_fake_script)()
+local function EWJZ_fake_script() -- OutlastHubNormalPremium_2.idk_5.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_5)
 
 	
@@ -15530,8 +15555,8 @@ local function MGHMSW_fake_script() -- OutlastHubNormalPremium_2.idk_5.LocalScri
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(MGHMSW_fake_script)()
-local function AWML_fake_script() -- OutlastHubNormalPremium_2.idk_6.LocalScript 
+coroutine.wrap(EWJZ_fake_script)()
+local function KJKNSKC_fake_script() -- OutlastHubNormalPremium_2.idk_6.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_6)
 
 	
@@ -15630,8 +15655,8 @@ local function AWML_fake_script() -- OutlastHubNormalPremium_2.idk_6.LocalScript
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(AWML_fake_script)()
-local function MDXEZPA_fake_script() -- OutlastHubNormalPremium_2.idk_7.LocalScript 
+coroutine.wrap(KJKNSKC_fake_script)()
+local function UIIF_fake_script() -- OutlastHubNormalPremium_2.idk_7.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_7)
 
 	
@@ -15729,8 +15754,8 @@ local function MDXEZPA_fake_script() -- OutlastHubNormalPremium_2.idk_7.LocalScr
 		setupToolListener(player.Character)
 	end
 end
-coroutine.wrap(MDXEZPA_fake_script)()
-local function PUFS_fake_script() -- OutlastHubNormalPremium_2.idk_8.LocalScript 
+coroutine.wrap(UIIF_fake_script)()
+local function GPRLBCA_fake_script() -- OutlastHubNormalPremium_2.idk_8.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_8)
 
 	
@@ -15831,8 +15856,8 @@ local function PUFS_fake_script() -- OutlastHubNormalPremium_2.idk_8.LocalScript
 	
 	
 end
-coroutine.wrap(PUFS_fake_script)()
-local function BLQQBWY_fake_script() -- OutlastHubNormalPremium_2.idk_9.LocalScript 
+coroutine.wrap(GPRLBCA_fake_script)()
+local function VCEKS_fake_script() -- OutlastHubNormalPremium_2.idk_9.LocalScript 
 	local script = Instance.new('LocalScript', OutlastHubNormalPremium_2.idk_9)
 
 	
@@ -15936,4 +15961,4 @@ local function BLQQBWY_fake_script() -- OutlastHubNormalPremium_2.idk_9.LocalScr
 	
 	
 end
-coroutine.wrap(BLQQBWY_fake_script)()
+coroutine.wrap(VCEKS_fake_script)()
